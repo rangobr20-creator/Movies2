@@ -1,0 +1,2379 @@
+#EXTM3U
+#EXTINF:0,--- LISTA GRATIS achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://www.achoTV.com
+#EXTINF:0,AD SPORT 1 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://adtv.ercdn.net/adsport1/adsport1_720p.m3u8
+#EXTINF:0,AD SPORT 2 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://adtv.ercdn.net/adsport2/adsport2_720p.m3u8
+#EXTINF:0,DUBAI SPORTS
+#EXTVLCOPT:network-caching=1000
+http://dmi.mangomolo.com:1935/dubaisports/smil:dubaisports.smil/playlist.m3u8
+#EXTINF:0,Esport3
+#EXTVLCOPT:network-caching=1000
+http://ccma-tva-int-abertis-live.hls.adaptive.level3.net/int/ngrp:es3_web/chunklist_b1296000_DVR.m3u8
+#EXTINF:30,Extrema TV
+#EXTVLCOPT:network-caching=1000
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+#EXTINF:0,MULTIMEDIOS
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:0,MLB TV
+#EXTVLCOPT:network-caching=1000
+http://mlblive-akc.mlb.com/ls01/mlbam/mlb_network/NETWORK_LINEAR_1/MLB_VIDEO_MLBN_FAUX_LINEAR_STREAM_1_MLB_Network_Linear_Stream_Tuesday_20170704_1499230681478/2400K/2400_slide.m3u8
+#EXTINF:0,PortalFoxMix Tv
+#EXTVLCOPT:network-caching=1000
+http://149.56.17.92:1935/portalfoxmix/_definst_/portalfoxmix/chunklist_w1915378513.m3u8
+#EXTINF:0,TNT
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(TNT_HD)/index.m3u8
+#EXTINF:0,Space
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(SPACE)/index.m3u8
+#EXTINF:0,Golden
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(GOLDEN_HD)/index.m3u8
+#EXTINF:0,Nat Geo Wild
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(NAT_GEO_WILD)/index.m3u8
+#EXTINF:0,TLX
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/chunklist_w1527043435_b1828000_sleng.m3u8?
+#EXTINF:0,Capital 21 CDMX
+#EXTVLCOPT:network-caching=1000
+http://23.227.189.81/ciudadtv/abr_ciudadtv/playlist.m3u8
+#EXTINF:0,Multimedios Monterrey
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist_400/57b4dbf5dbbfc8f16bb63ce1.m3u8?
+#EXTINF:0,Milenio TV
+#EXTVLCOPT:network-caching=1000
+http://bcoveliveios-i.akamaihd.net/hls/live/201661/57828478001/milenio_center_512k@51752.m3u8
+#EXTINF:0,Canal 10 Chetumal
+#EXTVLCOPT:network-caching=1000
+http://stream2.dynalias.com:1935/live/tvlive1/playlist.m3u8
+#EXTINF:0,15 TV
+#EXTVLCOPT:network-caching=1000
+http://live.gvstream.net:1935/e-tv-video/play.stream/playlist.m3u8
+#EXTINF:0,Latinos:TV Chile
+#EXTVLCOPT:network-caching=1000
+http://c13-ply.janus.cl/playlist/stream.m3u8?s=c13hd
+#EXTINF:19,Holvoet TV Chile
+#EXTVLCOPT:network-caching=1000
+http://unlimited6-cl.dps.live/holvoettv/holvoettv.smil/holvoettv/livestream1/chunks.m3u8
+#EXTINF:0,Digital 15
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2CLgJ6u
+#EXTINF:0,ARGENTINA:Canal 26
+#EXTVLCOPT:network-caching=1000
+http://200.115.193.177/live/26hd-720/.m3u8
+#EXTINF:0,Canal 26 1
+#EXTVLCOPT:network-caching=1000
+http://200.115.193.177/live/26hd-480/.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Canal 26 2
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:c26.smil/chunklist_w188793591_b1864000_sleng.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Canal 26 3
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:c26.smil/chunklist_w1700708876_b1264000_sleng.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Canal 2 Telpin Tv
+#EXTVLCOPT:network-caching=1000
+http://wowza.telpin.com.ar:1935/telpintv/ttv.stream_720p/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Canal 9 Salta
+#EXTVLCOPT:network-caching=1000
+http://panel.dattalive.com:1935/8250/8250/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:30,Ovacion
+#EXTVLCOPT:network-caching=1000
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
+#EXTINF:0,CANAL 6
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/chunklist_w1527043435_b1828000_sleng.m3u8?iptvgratis?
+#EXTINF:0,INFANTILES:LOCOMOTION
+#EXTVLCOPT:network-caching=1000
+http://locomotiontv.com/envivo/loco_channel/stream.m3u8
+#EXTINF:0,ARGENTINA:Litus | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://192.99.38.174:1935/litustv/ngrp:litustv_all/playlist.m3u8
+#EXTINF:0,UN3
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0064
+#EXTINF:60,DW
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0015
+#EXTINF:0,ST Santa Fe:5RTv - CTV - Recreo - ST Santa Fe
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0193
+#EXTINF:0,ME Mendoza:Acequia - 29.1TV - Mendoza  TV - ME Mendoza
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0158
+#EXTINF:0,5RTv RECREO SANTA FE
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0200
+#EXTINF:0,CANAL 2 de Jujuy
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0151
+#EXTINF:0,ARGENTINA:Canal 4 Posadas
+#EXTVLCOPT:network-caching=1000
+http://184.154.28.210:1935/canal4/canal4/live.m3u8
+#EXTINF:0,ARGENTINA:Canal 26 Buenos Aires (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar:1935/live/26hd-720/livestream.m3u8
+#EXTINF:0,ARGENTINA:Net TV
+#EXTVLCOPT:network-caching=1000
+http://unlimited2-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:0,ARGENTINA:TECtv
+#EXTVLCOPT:network-caching=1000
+http://lsd2-latam.secure2.footprint.net/hls-live/streamroot_lsd2latam-tectv/_definst_/live.m3u8
+#EXTINF:0,Digital 15
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVDO0011&mode=12
+#EXTINF:0,Telemicro 5
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVDO0005&mode=12
+#EXTINF:16,Tv Senado 2 SD
+#EXTVLCOPT:network-caching=1000
+http://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=tvsenado-sd
+#EXTINF:0,Canal Extremadura
+#EXTVLCOPT:network-caching=1000
+http://hlstv.canalextremadura.es/livetv/smil:multistream.smil/chunklist_b1596000_DVR.m3u8
+#EXTINF:0,PortalFoxMix Tv
+#EXTVLCOPT:network-caching=1000
+http://149.56.17.92:1935/portalfoxmix/_definst_/portalfoxmix/chunklist_w1915378513.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,M2o Tv
+#EXTVLCOPT:network-caching=1000
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-b.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,NRJ HITS TV Live
+#EXTVLCOPT:network-caching=1000
+http://5.196.138.6:1935/live/nrjbelgique/chunklist_w1099779633.m3u8?iptvgratis?chile.m3u8
+#EXTINF:35,FS1
+#EXTVLCOPT:network-caching=1000
+http://stream.fs1.tv:8080/hls/webstream.m3u8
+#EXTINF:14,Holvoet Copiapo
+#EXTVLCOPT:network-caching=1000
+http://unlimited6-cl.dps.live/holvoettv/holvoettv.smil/holvoettv/livestream1/chunks.m3u8?
+#EXTINF:0,VTV Valle de Aconcagua
+#EXTVLCOPT:network-caching=1000
+http://cdn.streamingmedia.cl:1935/live/vtv2//livestream1/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,VTV  HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://cdn.streamingmedia.cl:1935/live/rtmp.stream/hasbahca.m3u8
+#EXTINF:0,TVO San Vicente de tagua Tagua
+#EXTVLCOPT:network-caching=1000
+http://wow2.cl.digitalproserver.com/tvo/tvovivo/mp4:livestream1/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:13,Campus Tv Talca
+#EXTVLCOPT:network-caching=1000
+http://unlimited6-cl.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
+#EXTINF:0,El Pinguino Tv Punta Arenas
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_240p/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Sobrenatural Tv
+#EXTVLCOPT:network-caching=1000
+http://213.13.26.11:1935/live/sobrenaturaltv/livestream.m3u8
+#EXTINF:0,Tv Cret
+#EXTVLCOPT:network-caching=1000
+http://radiocret.net:1935/live/tvcret.sdp/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Comunion TV
+#EXTVLCOPT:network-caching=1000
+http://50.30.37.36:1935/live/smil:MyStream.smil/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,CTNi
+#EXTVLCOPT:network-caching=1000
+http://184.164.158.202:1936/48/smil:48.smil/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,CHILE:Pandero Music
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/panderocl/smil:panderocl.smil/chunklist_w229718808_b1936705.m3u8
+#EXTINF:0,CHILE:Pinguino TV (Opt-1)
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_720p/hasbahca.m3u8
+#EXTINF:0,LATINO:Cartoon Network
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.9/PLTV/88888888/224/3221226843/index.m3u8
+#EXTINF:0,LATINO:CGTN
+#EXTVLCOPT:network-caching=1000
+http://livees.cgtn.com/1000e/prog_index.m3u8
+#EXTINF:0,LATINO:Cuenca Vision
+#EXTVLCOPT:network-caching=1000
+http://wceatv1.srfms.com:2177/live/livestream/playlist.m3u8
+#EXTINF:0,LATINO:Deutsche Welle
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/index_1_av-p.m3u8
+#EXTINF:0,Latinos:TLX
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/chunklist_w1527043435_b1828000_sleng.m3u8?iptvgratis?Latinos.m3u8
+#EXTINF:0,PANAMA:ECO | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://cdnlive.medcom.com.pa/medcom-livestream/eco-live/playlist.m3u8
+#EXTINF:0,REPUBLICA DOMINICANA:Xtremo Channel Zol | SD
+#EXTVLCOPT:network-caching=1000
+http://ss6.domint.net:1948/zol_str/vzol/playlist.m3u8
+#EXTINF:0,BRASIL:SBT | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://evpp.mm.uol.com.br/ne10/ne10.smil/playlist.m3u8
+#EXTINF:0,News 12 NJ
+#EXTVLCOPT:network-caching=1000
+http://hls.iptv.optimum.net/news12/nipadlive/index_new.m3u8?callsign=N12NJ_CENTRAL
+#EXTINF:0,News 12 Weather & Traffic
+#EXTVLCOPT:network-caching=1000
+http://hls.iptv.optimum.net/news12/nipadlive/index_new.m3u8?callsign=N12TW_NJ
+#EXTINF:0,TELEVER
+#EXTVLCOPT:network-caching=1000
+http://tengomusica.ddns.net:1935/telever/telever.sdp/playlist.m3u8
+#EXTINF:0,BLOOMBERG
+#EXTVLCOPT:network-caching=1000
+http://cdn-videos.akamaized.net/btv/desktop/akamai/europe/live/primary.m3u8
+#EXTINF:10,TELEMICRO
+#EXTVLCOPT:network-caching=1000
+http://2.bp.blogspot.com/-f7WYgLyTPZo/VZQWilXAw9I/AAAAAAAALv0/zKc8sNAkREw/s1600/telemicro%2Bviva.png%22,TELEMICRO
+#EXTINF:0,telemundo
+#EXTVLCOPT:network-caching=1000
+http://freevectorlogo.net/wp-content/uploads/2011/06/telemundo-logo-vector-200x200.png%22
+#EXTINF:0,Telemundo
+#EXTVLCOPT:network-caching=1000
+http://vignette1.wikia.nocookie.net/inciclopedia/images/7/7a/Telemundo_tv_logo.png/revision/latest?cb=20071120204626,Telemundo
+#EXTINF:0,TG4
+#EXTVLCOPT:network-caching=1000
+http://csm-e.cds1.yospace.com/csm/live/74246610.m3u8
+#EXTINF:0,TGRT Belgesel
+#EXTVLCOPT:network-caching=1000
+http://cdn1.streamencoding.com:1935/tgrt_belgesel/amlst:live-30/playlist.m3u8
+#EXTINF:0,The Country Network
+#EXTVLCOPT:network-caching=1000
+https://dcunilive2-lh.akamaihd.net/i/dclive_1@390829/master.m3u8
+#EXTINF:0,The Travel Channel
+#EXTVLCOPT:network-caching=1000
+http://pili-live-hls.livelvy.sobeycache.com/livelvy/lvy1.m3u8
+#EXTINF:0,Three
+#EXTVLCOPT:network-caching=1000
+http://mediaworks-i.akamaihd.net/hls/live/220435/3812193411001/3news_live/master.m3u8
+#EXTINF:10,Throwback
+#EXTVLCOPT:network-caching=1000
+http://i.imgur.com/BTiGp2B.png?tecnotv%22,Throwback
+#EXTINF:0,TJK TV
+#EXTVLCOPT:network-caching=1000
+http://tjktv.ercdn.net/tjktv_576p.m3u8
+#EXTINF:10,Today
+#EXTVLCOPT:network-caching=1000
+http://i.imgur.com/BTiGp2B.png?tecnotv%22,Today
+#EXTINF:10,Toddler
+#EXTVLCOPT:network-caching=1000
+http://i.imgur.com/BTiGp2B.png?tecnotv%22,Toddler
+#EXTINF:0,TopShop
+#EXTVLCOPT:network-caching=1000
+http://tv-topshop.netrack.ru/hls/topshop.m3u8
+#EXTINF:0,Tr3ce
+#EXTVLCOPT:network-caching=1000
+http://vignette4.wikia.nocookie.net/logopedia/images/0/03/Canal_Tr3ce_HD.png/revision/latest?cb=20151214194315,Tr3ce
+#EXTINF:0,Telemax HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/tlxhd-720/playlist.m3u8
+#EXTINF:0,TDT
+#EXTVLCOPT:network-caching=1000
+http://coracyt.mega00.com:1935/live/coracyt/coracyt/playlist.m3u8
+#EXTINF:0,MIAMI TV
+#EXTVLCOPT:network-caching=1000
+http://usaserver.miamitvchannel.com/miamitv/smil:miamitv/playlist.m3u8
+#EXTINF:0,CANAL 26
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/26hd-360/playlist.m3u8
+#EXTINF:0,EFEKTO TV
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net/i/004rss0k8_1@301782/index_4_av-p.m3u8
+#EXTINF:0,TBN
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN07_delivery@186245/index_1728_av-b.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,TV 13
+#EXTVLCOPT:network-caching=1000
+http://streaming.enetres.net:1935/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/stream.m3u8
+#EXTINF:40,MEXICO:Multimedios Monterrey
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?iptvgratis?chile.m3u8
+#EXTINF:40,MEXICO:Multimedios
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,MEXICO:Multimedios
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57b4db886338448314449cfa.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,MEXICO:RTQ Queretaro
+#EXTVLCOPT:network-caching=1000
+http://wms.tecnoxia.com:1935/rytqrolive/rytqrolive/master.m3u8
+#EXTINF:0,BRAZIL:TV Diario
+#EXTVLCOPT:network-caching=1000
+http://slrp.sambavideos.sambatech.com:80/liveevent/tvdiario_7a683b067e5eee5c8d45e1e1883f69b9/livestream/live.m3u8
+#EXTINF:0,BRAZIL:Web TV Minas
+#EXTVLCOPT:network-caching=1000
+http://173.236.10.10:1935/webtvminas/webtvminas/live.m3u8
+#EXTINF:0,MEXICO:Teleformula (New)
+#EXTVLCOPT:network-caching=1000
+http://wms30.tecnoxia.com/radiof/abr_radioftele/playlist.m3u8
+#EXTINF:0,6 TV - Crespo - ER Entre Rios
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0143
+#EXTINF:0,Enlace Juvenil
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN08_delivery@186246/master.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,LATINO:TV Marti
+#EXTVLCOPT:network-caching=1000
+http://ocb-lh.akamaihd.net/i/ocb_mpls_tvmc1@383606/master.m3u8
+#EXTINF:0,TRECE
+#EXTVLCOPT:network-caching=1000
+http://streaming.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/mobile/chunklist.m3u8
+#EXTINF:0,FOX NEWS 23 INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+http://svc-lvanvato-cxtv-koki.cmgvideo.com/koki/2564k/index.m3u8
+#EXTINF:0,RAI NEWS 24 INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews_1200/chunklist.m3u8
+#EXTINF:0,DW español INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/index_1_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,TV5 MONDE INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+http://v3plusinfo247hls-i.akamaihd.net/hls/live/218877/v3plusinfo247hls/v3plusinfo247hls_1_1.m3u8
+#EXTINF:0,ALJAZEERA QATAR INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+http://aljazeera-eng-apple-live.adaptive.level3.net/apple/aljazeera/english/800.m3u8
+#EXTINF:0,CBSN INTERNACIONALES
+#EXTVLCOPT:network-caching=1000
+https://cbsnhls-i.akamaihd.net/hls/live/264710/cbsn_hlsprod_2/master_360.m3u8
+#EXTINF:0,PERU:BHtv (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://cdn1.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u8
+#EXTINF:0,BHTV
+#EXTVLCOPT:network-caching=1000
+http://cdn1.ujjina.com:1935/iptvbhtv/livebhtvtv/.m3u
+#EXTINF:0,LA BANDA CANAL SUR
+#EXTVLCOPT:network-caching=1000
+https://593fa17dec176.streamlock.net/cslabanda/cslabanda.stream/chunklist_w1970326303.m3u8
+#EXTINF:0,9 MULTIVISION HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://panel.dattalive.com:1935/8250/8250/chunklist_w1392684176.m3u8
+#EXTINF:0,TeleCaribe Deportes 2
+#EXTVLCOPT:network-caching=1000
+http://telecaribe-deportes.gcdn.anvato.net/hls/live/telecaribedeporteshd2/1296k/index.m3u8
+#EXTINF:0,ARGENTINA:America HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:0,CANAL 7 CBN ESPAÑOL
+#EXTVLCOPT:network-caching=1000
+http://bcliveuniv-lh.akamaihd.net/i/iptv2_1@194050/master.m3u8?tecnotv.info?iptv.m3u8
+#EXTINF:0,VISUAL RADIO
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/visualradio/mp4:visualradio/chunklist.m3u8?tecnotv.info?iptv.m3u8
+#EXTINF:0,LIVE VTV
+#EXTVLCOPT:network-caching=1000
+http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u8
+#EXTINF:0,Deutsche Welle
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/index_1_av-p.m3u8?sd=10&play-only=primary&rebase=on%20
+#EXTINF:0,Telenord
+#EXTVLCOPT:network-caching=1000
+http://www.coninfo.net:1935/previsoratv/live/chunklist_w1998857033.m3u8
+#EXTINF:0,PANDER0 MUSIC TOP
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/panderotop/smil:panderotop.smil/playlist.m3u8
+#EXTINF:0,GOSPEL CARTOON
+#EXTVLCOPT:network-caching=1000
+http://stmv1.srvstm.com/gospelcartoon/gospelcartoon/playlist.m3u8?wowzasessionid=495096105
+#EXTINF:0,Santa María TV
+#EXTVLCOPT:network-caching=1000
+http://www.trimi.com.ar/santa_maria/streaming/mystreamSantaMariaHSMed.m3u8
+#EXTINF:0,MUSICA:RED
+#EXTVLCOPT:network-caching=1000
+http://infored.lcdn.claro.net.co/Content/hls_clear/live/Channel(REDTVHD)/index.m3u8
+#EXTINF:0,EXTRA TV 42
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVCR0014
+#EXTINF:0,CEPTV CHACO
+#EXTVLCOPT:network-caching=1000
+http://dcunilive28-lh.akamaihd.net/i/dclive_1@533583/index_151_av-p.m3u8?sd=6&rebase=on
+#EXTINF:0,CANAL 9 DE SALTA
+#EXTVLCOPT:network-caching=1000
+http://panel.dattalive.com:1935/8250/8250/chunklist_w325606071.m3u8
+#EXTINF:0,8 DIGITAL
+#EXTVLCOPT:network-caching=1000
+http://stream02.shockmedia.com.ar:1935/canal2tunuyan/_definst_/canal2tunuyan/chunklist_w754849144.m3u8
+#EXTINF:0,TV SOLIDARIA
+#EXTVLCOPT:network-caching=1000
+http://panel2.cdnstreamserver.com/live/argentina-web.m3u8
+#EXTINF:0,ALCARRIA TV
+#EXTVLCOPT:network-caching=1000
+http://217.182.77.27/live/alcarriatv-livestream.m3u8
+#EXTINF:0,Televicentro de Nicaragua Canal 2
+#EXTVLCOPT:network-caching=1000
+http://162.244.81.181:1935/live/Stream1/chunklist_w762904416.m3u8
+#EXTINF:0,RADIO LA SALADA
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=LVAR0002
+#EXTINF:0,LANCELOT
+#EXTVLCOPT:network-caching=1000
+http://62.210.141.18:1935/directo/lancelot.television/chunklist_w350778724.m3u8
+#EXTINF:0,SUPER TV 55
+#EXTVLCOPT:network-caching=1000
+http://ss8.domint.net:2128/stv_str/tv55/chunklist_w19976954.m3u8
+#EXTINF:0,EUROPA PLUS TV
+#EXTVLCOPT:network-caching=1000
+http://teledifusion.tv:1935/cordoba/cordobalive/chunklist_w1004763452.m3u8
+#EXTINF:0,GARAGE TV
+#EXTVLCOPT:network-caching=1000
+http://186.0.233.76:1935/Garage/garage.smil/chunklist_w1771974564_b446000_sleng.m3u8
+#EXTINF:0,EQUIPE FRANCIA
+#EXTVLCOPT:network-caching=1000
+http://ec.playmedia.fr/lequipe21/live/chunklist_w307583200.m3u8
+#EXTINF:0,CDM TV
+#EXTVLCOPT:network-caching=1000
+http://205.164.56.130:1935/marcos536/marcos536/chunklist_w191773249.m3u8
+#EXTINF:0,CTN Internacional
+#EXTVLCOPT:network-caching=1000
+http://ph1.ministeriotv.com:1936/48/smil:48.smil/chunklist_w250775975_b1564000_sleng.m3u8
+#EXTINF:0,MTM TV Live
+#EXTVLCOPT:network-caching=1000
+http://wowza.btbn.tv/mtmtv/mp4:live/chunklist_w1966979125.m3u8
+#EXTINF:0,Top Sound TV Live
+#EXTVLCOPT:network-caching=1000
+http://tvstream.tvtopsound.com:1935/live/ngrp:mpegts.stream_all/chunklist_w969389792_b1248000.m3u8
+#EXTINF:0,SKY TG24 ITALIA
+#EXTVLCOPT:network-caching=1000
+http://skyianywhere2-i.akamaihd.net/hls/live/200275/tg24/stream2/streamPlaylist.m3u8
+#EXTINF:0,CANAL 13 DE PUERTO RICO
+#EXTVLCOPT:network-caching=1000
+http://live247tv.com:1935/worodtcanal13/worodtcanal13/chunklist_w333080128.m3u8
+#EXTINF:0,GOSPEL CARTOON
+#EXTVLCOPT:network-caching=1000
+http://stmv1.srvstm.com/gospelcartoon/gospelcartoon/playlist.m3u8?wowzasessionid=537256410
+#EXTINF:0,CANAL 7 ESPAÑA
+#EXTVLCOPT:network-caching=1000
+http://rtvmurcia_01-lh.akamaihd.net/i/rtvmurcia_1_0@507973/index_0_av-p.m3u8
+#EXTINF:0,RADIO NOVA MISIONES
+#EXTVLCOPT:network-caching=1000
+http://streamyes.alsolnet.com/radionovatv/live/chunklist_w592590970.m3u8
+#EXTINF:0,SBN PUERTO RICO
+#EXTVLCOPT:network-caching=1000
+http://ph1.ministeriotv.com:1936/48/smil:48.smil/chunklist_w326834189_b1564000_sleng.m3u8
+#EXTINF:0,Bonao TV
+#EXTVLCOPT:network-caching=1000
+http://ss1.domint.net:2226/btv_str/bonao/chunklist_w747729584.m3u8
+#EXTINF:0,TRA 45
+#EXTVLCOPT:network-caching=1000
+http://ss1.domint.net:2310/tra_str/canal45/chunklist_w1584687002.m3u8
+#EXTINF:0,Radio Capital TV
+#EXTVLCOPT:network-caching=1000
+http://capital_tv-lh.akamaihd.net/i/CapitalTv_1@183098/index_5_av-p.m3u8?sd=10&rebase=on?e74
+#EXTINF:0,1Music
+#EXTVLCOPT:network-caching=1000
+http://stream.1music.hu/stream/1music.m3u8
+#EXTINF:0,Armenian Public - 1 TV
+#EXTVLCOPT:network-caching=1000
+https://amtvdvr.tulix.tv/am2abr/tracks-v3a1/index.m3u8
+#EXTINF:0,Aliento Vision
+#EXTVLCOPT:network-caching=1000
+http://livestreamcdn.net:1935/AlientoSD/AlientoSD/chunklist_w359510231.m3u8
+#EXTINF:0,CTN Internacional
+#EXTVLCOPT:network-caching=1000
+http://184.164.158.202:1936/48/smil:48.smil/chunklist_w2065903390_b1564000_sleng.m3u8
+#EXTINF:0,DW Entretenimiento
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/index_5_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,HBO 2
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.5/PLTV/88888888/224/3221227026/03.m3u8
+#EXTINF:0,HBO 2 International
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.6/PLTV/88888888/224/3221227026/03.m3u8
+#EXTINF:0,NOTICIAS:London Live | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://bcoveliveios-i.akamaihd.net/hls/live/217434/3083279840001/master.m3u8
+#EXTINF:0,DEPORTES:Olympic Channel | FHD
+#EXTVLCOPT:network-caching=1000
+https://live.olympicchannel.com/ocs/channel01b/master.m3u8
+#EXTINF:0,TRECEVISION YUCATAN
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/trecevision/videotrecevision/playlist.m3u8?
+#EXTINF:0,Red Bull TV
+#EXTVLCOPT:network-caching=1000
+http://rbtvdiglinear-i.akamaihd.net/hls/live/241719/ATfallback/master.m3u8
+#EXTINF:0,TELEPIN HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://201.219.100.30:1935/telpintv/ttv.stream_720p/playlist.m3u8?tecnotv.info?iptv.m3u8
+#EXTINF:0,Trentino TV (Opt-1)
+#EXTVLCOPT:network-caching=1000
+http://77.72.196.214:8554/live/TrentinoTV/livestream.m3u8
+#EXTINF:0,Multimedios Laguna
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist_1200/57bf686a61ff39e1085d43e1.m3u8?
+#EXTINF:0,MLB
+#EXTVLCOPT:network-caching=1000
+http://mlblive-akc.mlb.com/ls01/mlbam/mlb_network/NETWORK_LINEAR_1/MLB_VIDEO_MLBN_FAUX_LINEAR_STREAM_1_MLBN_Linear_Stream_Friday_20180420_1524239987507/3000K/3000_slide.m3u8
+#EXTINF:0,pakapaka
+#EXTVLCOPT:network-caching=1000
+http://lsd2-latam.secure2.footprint.net/hls-live/streamroot_lsd2latam-pkpk/_definst_/live.m3u8
+#EXTINF:0,Canal 26
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/c26.smil/.m3u8
+#EXTINF:0,Encuentro
+#EXTVLCOPT:network-caching=1000
+http://lsd2-latam.secure2.footprint.net/hls-live/streamroot_lsd2latam-encuentro/_definst_/live.m3u8
+#EXTINF:0,Without category:History Lab
+#EXTVLCOPT:network-caching=1000
+http://wma10.fluidstream.net/HistoryLab/livestream/playlist.m3u8
+#EXTINF:0,Entretenimiento:VTV 2
+#EXTVLCOPT:network-caching=1000
+http://cdn.streamingmedia.cl:1935/live/vtv2/livestream3/playlist.m3u8
+#EXTINF:0,Space
+#EXTVLCOPT:network-caching=1000
+http://jadegames.ml/Content/HLS/Live/Channel(SPACE)/Stream(06)/index.m3u8
+#EXTINF:0,SPACE HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://jadegames.ml/Content/HLS/Live/Channel(SPACE)/Stream(05)/index.m3u8
+#EXTINF:0,DEPORTES:CDO Basico
+#EXTVLCOPT:network-caching=1000
+http://edge1.cl.grupoz.cl/cdofree/live/chunklist_w102518198.m3u8?xtreamiptv.m3u8
+#EXTINF:0,DEPORTES:SKY News
+#EXTVLCOPT:network-caching=1000
+http://skydvn-nowtv-atv-prod.skydvn.com/atv/skynews/1404/live/05.m3u8?xtreamiptv.m3u8
+#EXTINF:0,DEPORTES:BFM Sport
+#EXTVLCOPT:network-caching=1000
+http://rmc-i.akamaihd.net/hls/live/218333/876630703001/BFMSPORT/master.m3u8?xtreamiptv.m3u8
+#EXTINF:0,WILLAX TV PERU
+#EXTVLCOPT:network-caching=1000
+http://movil.mediastream.pe/vv_willax/livestream/playlist.m3u8
+#EXTINF:0,WILLAX TV PERU
+#EXTVLCOPT:network-caching=1000
+http://m.mediastream.pe/vv_willax/livestream/.m3u8
+#EXTINF:0,WILLAX TV PERU
+#EXTVLCOPT:network-caching=1000
+http://m.mediastream.pe/vv_willax/livestream/.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,DEPORTES:MLB Network
+#EXTVLCOPT:network-caching=1000
+http://mlblive-akc.mlb.com/ls01/mlbam/mlb_network/NETWORK_LINEAR_1/master_mobile.m3u8
+#EXTINF:0,DEPORTES:BFM Sport
+#EXTVLCOPT:network-caching=1000
+http://rmc-i.akamaihd.net/hls/live/218333/876630703001/BFMSPORT/master.m3u8
+#EXTINF:0,DEPORTES:Dubai Sports
+#EXTVLCOPT:network-caching=1000
+http://dmi.mangomolo.com:1935/dubaisports/smil:dubaisports.smil/master.m3u8
+#EXTINF:0,DEPORTES:AD Sports 1 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/adtv.m3u8?id=abudhabi_sports1
+#EXTINF:0,DEPORTES:AD Sports 2 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/adtv.m3u8?id=abudhabi_sports2
+#EXTINF:0,INFANTILES:AnimeXtv
+#EXTVLCOPT:network-caching=1000
+http://locomotiontv.com/envivo/test/animextv_alpha_131017.m3u8
+#EXTINF:0,ENTRETENIMIENTO:Uestv HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://cl.origin.grupoz.cl/uestv/live/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,NOTICIAS:CGTN 2
+#EXTVLCOPT:network-caching=1000
+http://live.cgtn.com/cctv-e.m3u8
+#EXTINF:0,NOTICIAS:CNN Turkia
+#EXTVLCOPT:network-caching=1000
+http://media.netd.com.tr/S1/HLS_LIVE/cnn_turk/1000/prog_index.m3u8
+#EXTINF:0,COLOMBIA:Canal Capital HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://us-b2-p-e-sx6.cdn.mdstrm.com/live-stream/57d01d6c28b263eb73b59a5a/publish/media_500.m3u8?dnt=true&es=us-b2-p-e-sx6.cdn.mdstrm.com&ote=1506105524968&ot=PhcZX6iEf6naqlTvLiSrJA&proto=http
+#EXTINF:0,PERU:Willax
+#EXTVLCOPT:network-caching=1000
+http://movil.mediastream.pe/vv_willax/livestream/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Chileiptv:CDO
+#EXTVLCOPT:network-caching=1000
+http://edge1.cl.grupoz.cl/cdofree/live/chunklist_w102518198.m3u8
+#EXTINF:0,Chileiptv:UesTV
+#EXTVLCOPT:network-caching=1000
+http://cl.origin.grupoz.cl/uestv/live/playlist.m3u8
+#EXTINF:0,Chileiptv:La Pintana TV
+#EXTVLCOPT:network-caching=1000
+http://cdn.vms.grupoz.cl/lapintanatv/content/5a7c8e25e19d3e641aca9fb2/hls/playlist.m3u8
+#EXTINF:0,Chileiptv:Lotería TV
+#EXTVLCOPT:network-caching=1000
+http://unlimited1-cl.dps.live/loteria/loteria.smil/loteria/livestream1/chunks.m3u8
+#EXTINF:0,Chileiptv:Al Jazeera
+#EXTVLCOPT:network-caching=1000
+http://aljazeera-eng-hd-live.hls.adaptive.level3.net/aljazeera/english2/index.m3u8
+#EXTINF:0,Chileiptv:INT Hispantv
+#EXTVLCOPT:network-caching=1000
+https://5a61de8ed719d.streamlock.net/live/ngrp:hispantv_all/playlist.m3u8
+#EXTINF:0,Telpin
+#EXTVLCOPT:network-caching=1000
+http://wowza.telpin.com.ar:1935/telpintv/ttv.stream_720p/.m3u8
+#EXTINF:0,Canal 26
+#EXTVLCOPT:network-caching=1000
+http://200.115.193.177/live/26hd-720/playlist.m3u8
+#EXTINF:0,Telpin
+#EXTVLCOPT:network-caching=1000
+http://201.219.100.30:1935/telpintv/ttv.stream_720p/chunklist_w1656240835.m3u8?
+#EXTINF:0,TLX
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/chunklist_w1527043435_b1828000_sleng.m3u8?eamogratis?Entretenimiento.m3u8
+#EXTINF:0,KTV Sport Kuwait
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktvsportslive/ksports.smil/chunklist.m3u8
+#EXTINF:0,BRAZIL:All Sports
+#EXTVLCOPT:network-caching=1000
+http://173.236.10.10:1935/dgrau/dgrau/playlist.m3u8
+#EXTINF:0,Radio Futuro Tv
+#EXTVLCOPT:network-caching=1000
+http://unlimited6-cl.dps.live/futurotv/futurotv.smil/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,Trailer TV Kids
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/trailertvkids/smil:trailertvkids.smil/playlist.m3u8
+#EXTINF:0,VTV
+#EXTVLCOPT:network-caching=1000
+http://cdn.streamingmedia.cl:1935/live//vtvvina/playlist.m3u8
+#EXTINF:0,Canal 21 Chillán
+#EXTVLCOPT:network-caching=1000
+http://edge1.cl.grupoz.cl/canal21tv/live/chunklist_w148640593.m3u8
+#EXTINF:0,Life tv
+#EXTVLCOPT:network-caching=1000
+http://178.132.6.97/uzivo/lifetvesp976/tracks-v1a1/mono.m3u8
+#EXTINF:0,TELE RED RETRO
+#EXTVLCOPT:network-caching=1000
+http://k4.usastreams.com/Telesistemas/Telesistemas/media_w352570325.m3u8
+#EXTINF:0,Canal de españa
+#EXTVLCOPT:network-caching=1000
+http://178.132.6.97/PrideTV1/tracks-v1a1/mono.m3u8
+#EXTINF:0,Hit tv
+#EXTVLCOPT:network-caching=1000
+http://kissfm-cires21-video.secure.footprint.net/hittv/bitrate_1.m3u8
+#EXTINF:0,VIVO 5
+#EXTVLCOPT:network-caching=1000
+http://stream.grupotelemicro.com/5.m3u8
+#EXTINF:0,PELICULAS INGLES
+#EXTVLCOPT:network-caching=1000
+http://alhls.cdn.zhanqi.tv/zqlive/197952_NHycj.m3u8
+#EXTINF:0,MAXPRIME
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.9/PLTV/88888888/224/3221226834/index.m3u8
+#EXTINF:0,UNIVERSAL CHANNEL
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.9/PLTV/88888888/224/3221226828/index.m3u8
+#EXTINF:0,FOXCINEMA
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.7/PLTV/88888888/224/3221226793/03.m3u8
+#EXTINF:0,CANAL BHTV
+#EXTVLCOPT:network-caching=1000
+http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/media_w554966584.m3u8
+#EXTINF:0,MICRO VISION
+#EXTVLCOPT:network-caching=1000
+http://190.103.183.24:1935/live/MicroHD/media_w1864019893.m3u8
+#EXTINF:0,FUEGOTV
+#EXTVLCOPT:network-caching=1000
+http://184.173.181.2:1935/8020/8020/playlist.m3u8
+#EXTINF:0,FOX MOVIES
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.6/PLTV/88888888/224/3221226321/index.m3u8
+#EXTINF:0,hbo2 dual (eng esp)
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.5/PLTV/88888888/224/3221227026/index.m3u8
+#EXTINF:0,ESPN 2
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.9/PLTV/88888888/224/3221226881/index.m3u8
+#EXTINF:0,Animal Planet
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.5/PLTV/88888888/224/3221226253/index.m3u8
+#EXTINF:0,AXS TV
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.6/PLTV/88888888/224/3221226568/index.m3u8
+#EXTINF:0,Big Ten Network
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.38/PLTV/88888888/224/3221226177/index.m3u8
+#EXTINF:0,cbs
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.50/PLTV/88888888/224/3221227041/index.m3u8
+#EXTINF:0,fox premium comedy (eng)
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.9/PLTV/88888888/224/3221226800/index.m3u8
+#EXTINF:0,Combat Go
+#EXTVLCOPT:network-caching=1000
+http://bcoveliveios-i.akamaihd.net/hls/live/632424/5725327446001_02/playlist.m3u8
+#EXTINF:0,Fox Sports Racing
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.8/PLTV/88888888/224/3221226181/index.m3u8
+#EXTINF:0,NBC
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.51/PLTV/88888888/224/3221227040/index.m3u8
+#EXTINF:0,EXTREMA TV
+#EXTVLCOPT:network-caching=1000
+http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/chunklist_w1749069089.m3u8
+#EXTINF:0,Bethel tv
+#EXTVLCOPT:network-caching=1000
+http://api.new.livestream.com/accounts/16199200/events/4590066/live.m3u8
+#EXTINF:0,TEVE VIDA
+#EXTVLCOPT:network-caching=1000
+http://205.164.56.130:1935/francescojavier522/francescojavier522/playlist.m3u8
+#EXTINF:0,Aliento vision.
+#EXTVLCOPT:network-caching=1000
+http://209.133.209.195:1935/AlientoSD/smil:AlientoSD.smil/playlist.m3u8
+#EXTINF:0,Aliento vision.
+#EXTVLCOPT:network-caching=1000
+http://livestreamcdn.net:1935/AlientoSD/AlientoSD/playlist.m3u8
+#EXTINF:0,ABN
+#EXTVLCOPT:network-caching=1000
+https://s3.abntelevision.com/avivamiento/avivamiento/playlist.m3u8
+#EXTINF:0,ESPN HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://80.80.160.168/live/6/live.m3u8
+#EXTINF:0,canal 4
+#EXTVLCOPT:network-caching=1000
+http://184.154.28.210:1935/canal4/canal4/media_w1793076184.m3u8
+#EXTINF:0,TLX
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/chunklist_w1527043435_b1828000_sleng.m3u8
+#EXTINF:0,DeporTV | SD
+#EXTVLCOPT:network-caching=1000
+https://564e2be0304b6.streamlock.net/DXTV/smil:DXTV/playlist.m3u8
+#EXTINF:0,BRAZIL:TVE Bahia
+#EXTVLCOPT:network-caching=1000
+http://200.187.60.190:80/hls-live/livepkgr/_definst_/irdeb/pgm-2.m3u8
+#EXTINF:0,BRAZIL:TVE Rio Grande do Sul (Opt-1)
+#EXTVLCOPT:network-caching=1000
+http://selpro1348.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:0,BRAZIL:TVE Rio Grande do Sul (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:0,BRAZIL:TV Brasil Animada
+#EXTVLCOPT:network-caching=1000
+http://stream2.ba.gov.br:80/hls-live/livepkgr/_definst_/irdeb/pgm-2.m3u8
+#EXTINF:0,BRAZIL:TV MCJ
+#EXTVLCOPT:network-caching=1000
+http://wse5.player.tv.br:1935/tvmcj/tvmcj/playlist.m3u8
+#EXTINF:0,A Media HBO
+#EXTVLCOPT:network-caching=1000
+http://persik.by/stream/2944/263250/643.m3u8
+#EXTINF:0,Retro Tv
+#EXTVLCOPT:network-caching=1000
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8?
+#EXTINF:0,M2o Tv
+#EXTVLCOPT:network-caching=1000
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-b.m3u8?
+#EXTINF:0,TVE 24H
+#EXTVLCOPT:network-caching=1000
+http://rtvev4-live.hss.adaptive.level3.net/egress/ahandler/rtvegl0/irtve01_lv3_aosv4_gl0/irtve01_lv3_aosv4_gl0.isml/irtve01_lv3_aosv4_gl0-audio=128000-video=400000.m3u8
+#EXTINF:0,CGTN Espanol
+#EXTVLCOPT:network-caching=1000
+http://live.cgtn.com/1000e/prog_index.m3u8
+#EXTINF:0,SAT
+#EXTVLCOPT:network-caching=1000
+http://hlstv.canalextremadura.es/livetv/smil:multistream.smil/chunklist_b264000_DVR.m3u8
+#EXTINF:0,Canal Parlamento
+#EXTVLCOPT:network-caching=1000
+http://congresodirecto-f.akamaihd.net/i/congreso6_1@54665/master.m3u8
+#EXTINF:0,NRJ HITS
+#EXTVLCOPT:network-caching=1000
+http://5.196.138.6:1935/live/nrjbelgique/chunklist_w1339281553.m3u8
+#EXTINF:0,SP:Hit TV
+#EXTVLCOPT:network-caching=1000
+http://kissfm-cires21-video.secure.footprint.net/hittv/bitrate_4.m3u8
+#EXTINF:0,M2O TV | SD
+#EXTVLCOPT:network-caching=1000
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-b.m3u8?sd=10&rebase=on
+#EXTINF:0,BOLIVIA: ATB
+#EXTVLCOPT:network-caching=1000
+http://stmv1.questreaming.com/atb/atb/playlist.m3u8
+#EXTINF:0,BRASIL SBT RJ
+#EXTVLCOPT:network-caching=1000
+http://evpp.mm.uol.com.br/ne10/ne10.smil/playlist.m3u8?ChannelsON
+#EXTINF:0,BRASIL SBT Imperatriz
+#EXTVLCOPT:network-caching=1000
+http://difusorama.zoeweb.tv:1935/z438-live/stream/chunklist_w264526402.m3u8?ChannelsON
+#EXTINF:0,BRASIL TV Escola
+#EXTVLCOPT:network-caching=1000
+http://slrp.sambavideos.sambatech.com/liveevent/acerpTvEscolaABR_1f9a5d00db56b3c3020b6ac3dd693e12/livestream1/chunklist.m3u8?ChannelsON
+#EXTINF:0,BRASIL Aparecida
+#EXTVLCOPT:network-caching=1000
+http://caikron.com.br:1935/tvaparecida/tvaparecida.stream/playlist.m3u8?ChannelsON
+#EXTINF:0,BRASIL TV Diario
+#EXTVLCOPT:network-caching=1000
+http://slrp.sambavideos.sambatech.com/liveevent/tvdiario_7a683b067e5eee5c8d45e1e1883f69b9/livestream/playlist.m3u8?ChannelsON
+#EXTINF:0,BRASIL Web TV Minas
+#EXTVLCOPT:network-caching=1000
+http://173.236.10.10:1935/webtvminas/webtvminas/live.m3u8?ChannelsON
+#EXTINF:0,BRASIL TVE BA
+#EXTVLCOPT:network-caching=1000
+http://stream2.ba.gov.br/hls-live/livepkgr/_definst_/irdeb/pgm-2.m3u8?ChannelsON
+#EXTINF:0,BRASIL TV Educativa
+#EXTVLCOPT:network-caching=1000
+http://rbc.directradios.com:1935/rbc/smil:rbc.smil/playlist.m3u8?ChannelsON
+#EXTINF:0,BRASIL CATVE
+#EXTVLCOPT:network-caching=1000
+http://wowza4.catve.com.br:1935/live/livestream/chunklist_w708731897.m3u8?ChannelsON
+#EXTINF:0,BRASIL TV Missão
+#EXTVLCOPT:network-caching=1000
+http://wse7.player.tv.br:1935/tvmissao/mp4:tvmissao/chunklist_w2064616456.m3u8?ChannelsON
+#EXTINF:0,BRASIL IMPD TV
+#EXTVLCOPT:network-caching=1000
+https://58a4464faef53.streamlock.net/impd/ngrp:impd_all/playlist.m3u8?ChannelsON?
+#EXTINF:0,BRASIL WEB TV Leao de Juda
+#EXTVLCOPT:network-caching=1000
+http://streaming63.sitehosting.com.br:1935/juda/juda/live.m3u8?ChannelsON
+#EXTINF:0,BRASIL WEB TV Nova Paraiba
+#EXTVLCOPT:network-caching=1000
+http://stmv1.euroti.com.br:1935/tv487/tv487/live.m3u8?ChannelsON
+#EXTINF:0,BRAZIL:Rede Meio Norte
+#EXTVLCOPT:network-caching=1000
+http://api.new.livestream.com/accounts/3332377/events/2958396/live.m3u8
+#EXTINF:0,BRAZIL:TV Faap
+#EXTVLCOPT:network-caching=1000
+http://midia.faap.br/faaplatamlive-live/stream_480/livestream.m3u8
+#EXTINF:0,BRAZIL:TV O Povo
+#EXTVLCOPT:network-caching=1000
+http://srv3.zoeweb.tv:1935/z01-live/stream/livestream.m3u8
+#EXTINF:0,CHILE:Pinguino TV*
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_source/livestream.m3u8
+#EXTINF:0,LATINO:Melody Channel
+#EXTVLCOPT:network-caching=1000
+http://186.155.200.118:1935/live/MelodyChannel/playlist.m3u8
+#EXTINF:0,Fox Movies
+#EXTVLCOPT:network-caching=1000
+http://200.89.190.162/live/live/FoxMoviesHD/SA_Live/FoxMoviesHD-video=3900000-audio_AACL_eng_144800_51=144800.m3u8
+#EXTINF:0,ATB
+#EXTVLCOPT:network-caching=1000
+http://186.121.206.197/live/daniel/index.m3u8
+#EXTINF:0,Fight time (ufc)
+#EXTVLCOPT:network-caching=1000
+http://node01.openfutbol.es/SVoriginOperatorEdge/128761.smil/.m3u8
+#EXTINF:0,Cooking Channel
+#EXTVLCOPT:network-caching=1000
+http://161.0.157.5/PLTV/88888888/224/3221226201/index.m3u8
+#EXTINF:0,Red Bull TV
+#EXTVLCOPT:network-caching=1000
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+#EXTINF:0,24/7 Channels:Niagara Falls Cam
+#EXTVLCOPT:network-caching=1000
+https://videos3.earthcam.com/fecnetwork/4559.flv/chunklist_w1710330302.m3u8
+#EXTINF:0,Weather Channels:Weather Nation
+#EXTVLCOPT:network-caching=1000
+http://cdnapi.kaltura.com/p/931702/sp/93170200/playManifest/entryId/1_oorxcge2/format/applehttp/protocol/http/uiConfId/28428751/a.m3u8?referrer=aHR0cDovL3d3dy50aG9ybnRvbndlYXRoZXIuY29t&playSessionId=4b35b8be-5eb6-d83e-c7be-2d4acc4942
+#EXTINF:0,Education Channels:DPAN TV- Sign Language Channel
+#EXTVLCOPT:network-caching=1000
+https://dplive-i.akamaihd.net/hls/live/264199/dpanlive/playlist.m3u8
+#EXTINF:0,Entertainment TV:ITV 4 (VOD)
+#EXTVLCOPT:network-caching=1000
+https://itvliveevents-i.akamaihd.net/hls/live/203496/itvliveevents/ITVEVTMN/master.m3u8
+#EXTINF:0,Discovery Channel
+#EXTVLCOPT:network-caching=1000
+http://80.80.160.168/live/8/live.m3u8
+#EXTINF:0,Showtime
+#EXTVLCOPT:network-caching=1000
+http://80.80.160.168/live/7/live.m3u8
+#EXTINF:0,DW ESP
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net:80/i/dwstream3_live@124409/index_5_av-p.m3u8
+#EXTINF:0,TRAVEL HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://31.13.223.104:1935/travel/community.stream/playlist.m3u8
+#EXTINF:0,NC+ MUSICA
+#EXTVLCOPT:network-caching=1000
+http://123.30.134.108:1935/live/nctlive/playlist.m3u8
+#EXTINF:0,COLOMBIA:Canal Capital HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://us-b2-p-e-sx6.cdn.mdstrm.com/live-stream/57d01d6c28b263eb73b59a5a/publish/media_500.m3u8?dnt=true&es=us-b2-p-
+#EXTINF:0,TravelHD
+#EXTVLCOPT:network-caching=1000
+http://31.13.223.104:1935/travel/community.stream/chunklist_w511463959.m3u8
+#EXTINF:0,GOLDEN PLUS
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(GOLDEN_HD)/Stream(06)/index.m3u8
+#EXTINF:0,Telemundo
+#EXTVLCOPT:network-caching=1000
+https://i.imgur.com/sxNI7nx.png%22,Telemundo
+#EXTINF:0,Telemundo
+#EXTVLCOPT:network-caching=1000
+http://vignette1.wikia.nocookie.net/inciclopedia/images/7/7a/Telemundo_tv_logo.png/revision/latest?
+#EXTINF:0,SPACE HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(SPACE)/Stream(05)/index.m3u8
+#EXTINF:0,TNT HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(TNT_HD)/Stream(06)/index.m3u8
+#EXTINF:0,NAT GEO WILD
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(NAT_GEO_WILD)/Stream(05)/index.m3u8
+#EXTINF:0,ECO TV
+#EXTVLCOPT:network-caching=1000
+http://cdnlive.medcom.com.pa/medcom-livestream/eco-live/eco-live/streamout-360p/chunks.m3u8
+#EXTINF:0,DW NEWS
+#EXTVLCOPT:network-caching=1000
+http://dwstream4-lh.akamaihd.net:80/i/dwstream4_live@131329/index_1_av-b.m3u8
+#EXTINF:0,Channel NEWS Asia
+#EXTVLCOPT:network-caching=1000
+http://imtcnai-lh.akamaihd.net/i/cnai_main@334572/master.m3u8
+#EXTINF:0,Antena Chuhuahua
+#EXTVLCOPT:network-caching=1000
+http://50.7.98.234:1935/grd/videogrd/chunklist_w1384530867.m3u8
+#EXTINF:0,Telesur de Oaxaca
+#EXTVLCOPT:network-caching=1000
+https://d2ajt1gpdtnw25.cloudfront.net/mbliveMain/480p/chunklist.m3u8
+#EXTINF:0,TV Oriente
+#EXTVLCOPT:network-caching=1000
+http://204.12.193.98:1935/TvHD/roriente/playlist.m3u8
+#EXTINF:0,Globo TV Honduras
+#EXTVLCOPT:network-caching=1000
+http://tv.aliasdns.info:8979/live/g13/playlist.m3u8
+#EXTINF:0,Teleceiba Canel 7
+#EXTVLCOPT:network-caching=1000
+http://190.11.224.14:8134/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
+#EXTINF:0,Canal 22
+#EXTVLCOPT:network-caching=1000
+http://canal22santiago.cl/playlist.m3u8
+#EXTINF:0,Holvoet TV
+#EXTVLCOPT:network-caching=1000
+http://unlimited5-cl.dps.live/holvoettv/holvoettv.smil/playlist.m3u8
+#EXTINF:0,Pinguino TV
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_360p/BratuMarian.m3u8
+#EXTINF:0,Canal 2 Nicaragua
+#EXTVLCOPT:network-caching=1000
+http://162.244.81.181:1935/live/Stream1/playlist.m3u8
+#EXTINF:0,CDM
+#EXTVLCOPT:network-caching=1000
+http://live247tv.net:1935/marcos536/marcos536/chunklist_w704457421.m3u8
+#EXTINF:0,TELESUR CUBA
+#EXTVLCOPT:network-caching=1000
+http://wceatv1.srfms.com:2177/live/livestream/playlist.m3u8?JoCaRoIPTV.m3u8
+#EXTINF:0,ATB
+#EXTVLCOPT:network-caching=1000
+http://stmv1.questreaming.com/atb/atb/playlist.m3u8?wowzasessionid=Zoiper
+#EXTINF:0,Retro Tv
+#EXTVLCOPT:network-caching=1000
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
+#EXTINF:0,Pinguino TV
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2qwNmPB
+#EXTINF:0,49 TV
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2CZmRFb
+#EXTINF:0,Teleislas
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2CKGOT8
+#EXTINF:0,EXTREMADURA TV
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2CLkNU9
+#EXTINF:0,LEVANTE TV
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2qvO4N8
+#EXTINF:0,324
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2CNMRXj
+#EXTINF:0,TV3
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2m2SoP8
+#EXTINF:0,Canal 8 Italia
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/canale8/mp4:canale8/playlist.m3u8
+#EXTINF:0,Capital 21 | SD
+#EXTVLCOPT:network-caching=1000
+http://wowzaprod158-i.akamaihd.net/hls/live/595142/a9251b55/playlist.m3u8?set-akamai-hls-revision=5&set-cc-
+#EXTINF:0,LEVANTE TV
+#EXTVLCOPT:network-caching=1000
+http://teledifusion.tv:1935/levantetvlive/levantetvlive/playlist.m3u8
+#EXTINF:0,Canal Provincial San Miguel
+#EXTVLCOPT:network-caching=1000
+http://www.trimi.com.ar/provincial/streaming/mystreamProvincialHSMed.m3u8
+#EXTINF:0,PortalFoxMix Tv En Vivo Online
+#EXTVLCOPT:network-caching=1000
+http://tv.portalfoxmix.club:1935/portalfoxmix/portalfoxmix/chunklist_w707723531.m3u8
+#EXTINF:0,Uestv
+#EXTVLCOPT:network-caching=1000
+http://cl.origin.grupoz.cl/uestv/live/chunklist_w694016780.m3u8
+#EXTINF:0,GULLI
+#EXTVLCOPT:network-caching=1000
+http://gulli-hls-live.akamaized.net/gulli.isml/gulli-audio101=48000-video=200000.m3u8
+#EXTINF:0,T V3
+#EXTVLCOPT:network-caching=1000
+http://ccma-tva-int-abertis-live.hls.adaptive.level3.net/int/ngrp:tv3_web/.m3u8
+#EXTINF:0,Radio Montecarlo
+#EXTVLCOPT:network-caching=1000
+http://wow01.105.net/live/rmc1/playlist.m3u8
+#EXTINF:0,RADIO 105 TV
+#EXTVLCOPT:network-caching=1000
+http://fms.105.net:1935/live/105Test1/livestream.m3u8
+#EXTINF:0,BANDA MAX
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(BANDAMAX)/index.m3u8
+#EXTINF:0,NICK_JR
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(NICK_JR)/index.m3u8
+#EXTINF:0,CULTURA:CGTN Documentary
+#EXTVLCOPT:network-caching=1000
+http://live.cgtn.com/cctv-d.m3u8
+#EXTINF:0,Super 3
+#EXTVLCOPT:network-caching=1000
+http://ccma-tva-es-cellnex-live-hls.secure.footprint.net/cat/ngrp:c33_web/chunklist_b1296000_DVR.m3u8
+#EXTINF:0,HB TV
+#EXTVLCOPT:network-caching=1000
+http://k3.usastreams.com:1935/HBTV/HBTV/playlist.m3u8
+#EXTINF:0,Cachipum tv
+#EXTVLCOPT:network-caching=1000
+http://edge1.cl.grupoz.cl/cachipuntv/live/playlist.m3u8
+#EXTINF:0,Peques Tv
+#EXTVLCOPT:network-caching=1000
+http://panel2.cdnstreamserver.com/live/peque-pequetv.m3u8
+#EXTINF:0,Chicos IPE
+#EXTVLCOPT:network-caching=1000
+http://cdnh4.iblups.com/hls/OVJNKV4pSr.m3u8
+#EXTINF:0,Wow tv
+#EXTVLCOPT:network-caching=1000
+http://cdn.elsalvadordigital.com:1935/wowtv/wowtv/playlist.m3u8
+#EXTINF:0,orbit tv
+#EXTVLCOPT:network-caching=1000
+http://ss6.domint.net:2082/202_str/orbittv/media_w29206476_playlist.m3u8
+#EXTINF:0,Galaxia
+#EXTVLCOPT:network-caching=1000
+http://server3.prostudionetwork.com:1957/telecontacto/galaxia/chunklist_w500062277.m3u8
+#EXTINF:0,EfectoTv
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net/i/004rss0k8_1@301782/index_3_av-p.m3u8
+#EXTINF:0,Canal 8
+#EXTVLCOPT:network-caching=1000
+http://bcliveuniv-lh.akamaihd.net/i/Live_1@170324/master.m3u8
+#EXTINF:0,be group-title=ENTRETENIMIENTONRJ HITS TV
+#EXTVLCOPT:network-caching=1000
+http://5.196.138.6:1935/live/nrjbelgique/chunklist_w1099779633.m3u8
+#EXTINF:0,France24
+#EXTVLCOPT:network-caching=1000
+http://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+#EXTINF:0,KTO
+#EXTVLCOPT:network-caching=1000
+http://livehdkto-lh.akamaihd.net/i/LiveStream_1@178944/master.m3u8
+#EXTINF:0,8 MONTBLANC
+#EXTVLCOPT:network-caching=1000
+http://www.digiclic-streaming.com:8134/hls-live/livepkgr/_definst_/liveevent/tv82.m3u8
+#EXTINF:0,Canale 7
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
+#EXTINF:0,Canale 10
+#EXTVLCOPT:network-caching=1000
+http://37.187.142.147:1935/ch10live/high.stream/live.m3u8
+#EXTINF:0,SuperTV
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
+#EXTINF:0,telePAVIA
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8
+#EXTINF:0,TSN
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/tsn2/tsn2/live.m3u8
+#EXTINF:0,Movies: La gran apuesta - The Big short 2015
+#EXTVLCOPT:network-caching=1000
+https://www.vidio.com/videos/1230290/vjs_playlist.m3u8
+#EXTINF:0,Runway Fashion
+#EXTVLCOPT:network-caching=1000
+http://runway.videocdn.scaleengine.net/runway-iphone/play/runway/chunklist.m3u8
+#EXTINF:0,HCH Tv
+#EXTVLCOPT:network-caching=1000
+http://4.31.30.140:1935/live/hchtvdigital/playlist.m3u8
+#EXTINF:0,Radio Zero Tv
+#EXTVLCOPT:network-caching=1000
+http://unlimited5-cl.dps.live/zerotv/zerotv.smil/zerotv/livestream1/chunks.m3u8
+#EXTINF:0,BYU Televisi0n
+#EXTVLCOPT:network-caching=1000
+http://byuhd2-lh.akamaihd.net/i/byutvglobalhd2_live@103134/master.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,BYU Televisi0n Latino
+#EXTVLCOPT:network-caching=1000
+http://byuhd2-lh.akamaihd.net/i/byutvintspanhd2_live@103133/master.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,TV Meio Norte
+#EXTVLCOPT:network-caching=1000
+http://api.new.livestream.com/accounts/3332377/events/2958396/live.m3u8?
+#EXTINF:0,TV FAAP
+#EXTVLCOPT:network-caching=1000
+http://midia.faap.br:80/faaplatamlive-live/stream_720/livestream.m3u8?
+#EXTINF:0,Rede Brasil DE
+#EXTVLCOPT:network-caching=1000
+http://rbc.directradios.com:1935/rbc/smil:rbc.smil/playlist.m3u8?
+#EXTINF:0,TVE RS
+#EXTVLCOPT:network-caching=1000
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8?
+#EXTINF:0,NBR
+#EXTVLCOPT:network-caching=1000
+http://ebctveventual01-live.hls.adaptive.level3.net/hls-live/ebcremuxlive-ebctveventual01/_definst_/live.m3u8
+#EXTINF:0,G2PTV
+#EXTVLCOPT:network-caching=1000
+http://srv3.zoeweb.tv:1935/z474-live/aovivo/playlist.m3u8?
+#EXTINF:0,CBN News
+#EXTVLCOPT:network-caching=1000
+http://bcliveuniv-lh.akamaihd.net:80/i/news_1@194050/master.m3u8
+#EXTINF:0,TBN
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN01_delivery@186239/master.m3u8
+#EXTINF:0,NRB Network
+#EXTVLCOPT:network-caching=1000
+http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
+#EXTINF:0,Hillsong Channel
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN02_delivery@186240/master.m3u8
+#EXTINF:0,Assemblee Nationale du Quebec (French)
+#EXTVLCOPT:network-caching=1000
+http://diffusionm4.assnat.qc.ca/canal9/250.sdp/playlist.m3u8
+#EXTINF:0,Canal Savoir (French)
+#EXTVLCOPT:network-caching=1000
+http://stream.canalsavoir.tv/livestream/stream.m3u8
+#EXTINF:0,CBC Radio One
+#EXTVLCOPT:network-caching=1000
+http://liveradio.cbc.ca/i/CBCR1_OTT@348188/master.m3u8
+#EXTINF:0,CBC Radio 2
+#EXTVLCOPT:network-caching=1000
+http://liveradiocanada.cbc.ca/i/CBCR2_TOR@382863/master.m3u8
+#EXTINF:0,BBC Radio One
+#EXTVLCOPT:network-caching=1000
+http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_vlow/ak/bbc_radio_one.m3u8
+#EXTINF:0,BBC Radio Two
+#EXTVLCOPT:network-caching=1000
+http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_vlow/ak/bbc_radio_two.m3u8
+#EXTINF:0,BBC Radio Four
+#EXTVLCOPT:network-caching=1000
+http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_vlow/ak/bbc_radio_fourfm.m3u8
+#EXTINF:0,RTE Jr.
+#EXTVLCOPT:network-caching=1000
+https://cdn.rasset.ie/hls-live/_definst_/rtejr/rtejr-576.m3u8
+#EXTINF:0,2GB Sydney
+#EXTVLCOPT:network-caching=1000
+http://syd2gbaud-lh.akamaihd.net/i/sydneygbaudio_1@367120/master.m3u8
+#EXTINF:0,2UE Sydney
+#EXTVLCOPT:network-caching=1000
+http://syd2uevid-lh.akamaihd.net/i/sydneyuevid_1@110994/index_500_av-p.m3u8
+#EXTINF:0,3AW Melbourne
+#EXTVLCOPT:network-caching=1000
+http://melb3awvid-lh.akamaihd.net/i/melbournevid_1@109381/master.m3u8
+#EXTINF:0,ABC Radio Canberra
+#EXTVLCOPT:network-caching=1000
+http://abcradiolivehls-lh.akamaihd.net/i/localcanberra_1@327263/master.m3u8
+#EXTINF:0,ABC Jazz
+#EXTVLCOPT:network-caching=1000
+http://abcradiolivehls-lh.akamaihd.net/i/abcjazz_1@327288/master.m3u8
+#EXTINF:0,Baden TV
+#EXTVLCOPT:network-caching=1000
+http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
+#EXTINF:0,Elbekanal
+#EXTVLCOPT:network-caching=1000
+http://62.113.210.250/medienasa-live/_definst_/mp4:elbe_high/chunklist_w1146564478.m3u8
+#EXTINF:0,Franken Fernsehen
+#EXTVLCOPT:network-caching=1000
+http://frankentv.iptv-playoutcenter.de:1935/frankentv/frankentv.stream_1/playlist.m3u8
+#EXTINF:0,HR Fernsehen
+#EXTVLCOPT:network-caching=1000
+http://livestream-1.hr.de:80/i/hr_fernsehen@75910/master.m3u8
+#EXTINF:0,Munchen TV
+#EXTVLCOPT:network-caching=1000
+http://muenchentv.iptv-playoutcenter.de:1935/muenchentv/muenchentv.stream_2/playlist.m3u8
+#EXTINF:0,Noa 4 Hamburg
+#EXTVLCOPT:network-caching=1000
+http://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+#EXTINF:0,RFO
+#EXTVLCOPT:network-caching=1000
+http://rfo.iptv-playoutcenter.de:1935/rfo/rfo.stream_2/playlist.m3u8
+#EXTINF:0,Rheinmain TV
+#EXTVLCOPT:network-caching=1000
+http://62.67.13.54:1935/rmtv/rmtv_livestream/playlist.m3u8
+#EXTINF:0,tagesschau24
+#EXTVLCOPT:network-caching=1000
+http://tagesschau-lh.akamaihd.net/i/tagesschau_1@119231/master.m3u8
+#EXTINF:0,TV Oberfranken
+#EXTVLCOPT:network-caching=1000
+http://tvoberfranken.iptv-playoutcenter.de:1935/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8
+#EXTINF:0,QVC
+#EXTVLCOPT:network-caching=1000
+http://ios-stream.qvc.de/qvc.m3u8
+#EXTINF:0,Omroep West
+#EXTVLCOPT:network-caching=1000
+http://d2dslh4sd7yvc1.cloudfront.net/live/omroepwest/ngrp:tv-feed_all/playlist.m3u8
+#EXTINF:0,RTV Rijnmond
+#EXTVLCOPT:network-caching=1000
+http://d1eexm99gmxi2a.cloudfront.net/live/rijnmond/ngrp:TV-Rijnmond_all/playlist.m3u8
+#EXTINF:0,RUV
+#EXTVLCOPT:network-caching=1000
+http://ruvruverl-live.hls.adaptive.level3.net/ruv/ruverl/index/stream4.m3u8
+#EXTINF:0,Kanal 10
+#EXTVLCOPT:network-caching=1000
+http://cdn-kanal10.crossnet.net/kanal10no/live1/playlist.m3u8
+#EXTINF:0,Stortinget
+#EXTVLCOPT:network-caching=1000
+http://flash0.19333-live0.dna.qbrick.com:1935/19333-live0/push-stortinget_1/playlist.m3u8
+#EXTINF:0,24 Corren
+#EXTVLCOPT:network-caching=1000
+http://lw-ntm-live.lwcdn.com/live/amlst:2df87a73-e998-4be4-b469-8e1614976f3c_all/playlist.m3u8
+#EXTINF:0,Kanal 10
+#EXTVLCOPT:network-caching=1000
+http://cdn-kanal10.crossnet.net:1935/kanal10/mp4:mpegts.stream/playlist.m3u8
+#EXTINF:0,ATV (Dutch)
+#EXTVLCOPT:network-caching=1000
+http://urtmpkal-f.akamaihd.net/i/1ut1nl3fq_1@316656/master.m3u8
+#EXTINF:0,TVL (Dutch)
+#EXTVLCOPT:network-caching=1000
+http://urtmpkal-f.akamaihd.net/i/1ef9833b4_1@128347/master.m3u8
+#EXTINF:0,Alsace 20
+#EXTVLCOPT:network-caching=1000
+http://live.alsace20.fr/live/alsace20/ngrp:alsace20_all/playlist.m3u8
+#EXTINF:0,Francophonie 24
+#EXTVLCOPT:network-caching=1000
+http://mv2.tvfrancophonie.org/live/Stream1/media_b776739_w671289549.m3u8
+#EXTINF:0,La Chaine Normande
+#EXTVLCOPT:network-caching=1000
+http://live.lachainenormande.fr/live/lcn/livestream/playlist.m3u8
+#EXTINF:0,Alto Adige TV
+#EXTVLCOPT:network-caching=1000
+http://77.72.196.214:8554/live/AltoAdigeTV/livestream.m3u8
+#EXTINF:0,m20 TV
+#EXTVLCOPT:network-caching=1000
+http://m2otv-lh.akamaihd.net/i/m2oTv_1@186074/index_600_av-p.m3u8
+#EXTINF:0,Radio Iglesias
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/visualradio/mp4:visualradio/chunklist.m3u8
+#EXTINF:0,Radio Italia TV
+#EXTVLCOPT:network-caching=1000
+http://radioitaliatv-lh.akamaihd.net/i/radioitaliatv_1@329645/index_720x480_av-p.m3u8
+#EXTINF:0,Sudtirol TV
+#EXTVLCOPT:network-caching=1000
+http://77.72.196.214:8554/live/SuedtirolTV/livestream.m3u8
+#EXTINF:0,TeleArena
+#EXTVLCOPT:network-caching=1000
+http://wma07.fluidstream.net:1935/TeleArena/livestream/playlist.m3u8
+#EXTINF:0,Trentino TV*
+#EXTVLCOPT:network-caching=1000
+http://77.72.196.214:8554/live/TrentinoSAT/livestream.m3u8
+#EXTINF:0,Video Brescia
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/videobrescia/videobrescia/live.m3u8
+#EXTINF:0,Impact
+#EXTVLCOPT:network-caching=1000
+http://206.190.141.27:1935/live/impact/playlist.m3u8
+#EXTINF:0,RBC
+#EXTVLCOPT:network-caching=1000
+http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
+#EXTINF:0,RZD TV
+#EXTVLCOPT:network-caching=1000
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:0,Mir 24
+#EXTVLCOPT:network-caching=1000
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:0,112 Ukraine
+#EXTVLCOPT:network-caching=1000
+http://app.live.112.events/hls/112hd_mid/index.m3u8
+#EXTINF:0,Acasa TV
+#EXTVLCOPT:network-caching=1000
+http://hls.protv.md/acasatv/acasatv.m3u8
+#EXTINF:0,Pro TV
+#EXTVLCOPT:network-caching=1000
+http://hls.protv.md/hls/protv.m3u8
+#EXTINF:0,Publika TV
+#EXTVLCOPT:network-caching=1000
+http://livebeta.publika.md/LIVE/P/6810.m3u8
+#EXTINF:0,TV Duga
+#EXTVLCOPT:network-caching=1000
+http://w10.streamgb.com:1935/dugaplus/dugaplus/playlist.m3u8
+#EXTINF:0,BN TV
+#EXTVLCOPT:network-caching=1000
+http://tvstream.rtvbn.com:1935/live/stream/chunklist_w1957700324.m3u8
+#EXTINF:0,RETV
+#EXTVLCOPT:network-caching=1000
+http://edge-telia1.tiesraides.lv/live/retv.lv.1_1/playlist_b1825196.m3u8
+#EXTINF:0,Tallinna TV
+#EXTVLCOPT:network-caching=1000
+http://egress.cdn.mind.ee/tallinnatv_live/_definst_/smil:live.smil/playlist.m3u8
+#EXTINF:0,TV 8
+#EXTVLCOPT:network-caching=1000
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
+#EXTINF:0,TV Lux
+#EXTVLCOPT:network-caching=1000
+http://live.tvlux.sk:1935/lux/lux.stream_360p/chunklist_w1295439472.m3u8
+#EXTINF:0,TV Nitricka
+#EXTVLCOPT:network-caching=1000
+http://195.168.28.243/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
+#EXTINF:0,Acheloos TV
+#EXTVLCOPT:network-caching=1000
+http://srv.viiideo.gr:1935/axeloos/live/playlist.m3u8
+#EXTINF:0,Cannali TV
+#EXTVLCOPT:network-caching=1000
+http://live.streams.ovh:1935/cannali/cannali/playlist.m3u8
+#EXTINF:0,Crete TV
+#EXTVLCOPT:network-caching=1000
+http://live.cretetv.gr:1935/cretetv/myStream/playlist.m3u8
+#EXTINF:0,Ionian Channel
+#EXTVLCOPT:network-caching=1000
+http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
+#EXTINF:0,Kontra
+#EXTVLCOPT:network-caching=1000
+http://flashcloud.mediacdn.com/live/kontratv/.m3u8
+#EXTINF:0,Life Kids Network
+#EXTVLCOPT:network-caching=1000
+http://live.streams.ovh:1935/LIFEHD/LIFEHD/playlist.m3u8
+#EXTINF:0,Vouli TV
+#EXTVLCOPT:network-caching=1000
+http://streamer-cache.grnet.gr/parliament/hls/webtv.m3u8
+#EXTINF:0,Sigma TV (Greek)
+#EXTVLCOPT:network-caching=1000
+http://81.21.47.74/hls/live.m3u8
+#EXTINF:0,TRT Avaz
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTAVAZ_1@182244/master.m3u8
+#EXTINF:0,TRT Cocuk
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTCOCUK_1@181844/master.m3u8
+#EXTINF:0,TRT Haber
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTHABERHD_1@181942/master.m3u8
+#EXTINF:0,TRT Muzik
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTMUZIK_1@181845/master.m3u8
+#EXTINF:0,TRT Turk
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTTURK_1@182144/master.m3u8
+#EXTINF:0,Rudaw
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/rudawlive/rudawlive.smil/playlist.m3u8
+#EXTINF:0,TRT Kurdi
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRT6_1@181944/master.m3u8
+#EXTINF:0,Knesset Channel
+#EXTVLCOPT:network-caching=1000
+http://w3.013.gostreaming.tv:1935/Knesset/myStream/playlist.m3u8
+#EXTINF:0,9x Jalwa
+#EXTVLCOPT:network-caching=1000
+http://ind28-lh.akamaihd.net/i/ind28_9xjalwa@424619/master.m3u8
+#EXTINF:0,ABP News
+#EXTVLCOPT:network-caching=1000
+http://hindiabp-lh.akamaihd.net/i/hindiabp1new_1@192103/master.m3u8
+#EXTINF:0,ABP Ananda
+#EXTVLCOPT:network-caching=1000
+http://bengaliabp-lh.akamaihd.net/i/abpbanglanew_1@192108/master.m3u8
+#EXTINF:0,ABP Asmita
+#EXTVLCOPT:network-caching=1000
+http://abpasmita-lh.akamaihd.net:80/i/abpasmita_1@77821/master.m3u8
+#EXTINF:0,Bloomberg India
+#EXTVLCOPT:network-caching=1000
+http://bloomtv.live-s.cdn.bitgravity.com/cdn-live-b5/_definst_/bloomtv/live/feed01/playlist.m3u8
+#EXTINF:0,DD News
+#EXTVLCOPT:network-caching=1000
+http://nicls1-lh.akamaihd.net/i/ddnews_1@409133/master.m3u8
+#EXTINF:0,ET Now
+#EXTVLCOPT:network-caching=1000
+http://etnowweblive-lh.akamaihd.net/i/Etnow-TIL-WAP/ETNowweb_1@348070/master.m3u8
+#EXTINF:0,India TV
+#EXTVLCOPT:network-caching=1000
+http://indiatvnews-lh.akamaihd.net/i/ITV_1@199237//master.m3u8
+#EXTINF:0,Mirror Now
+#EXTVLCOPT:network-caching=1000
+http://mbnowweb-lh.akamaihd.net/i/MBNOW/mbnowweb_1@346545/master.m3u8
+#EXTINF:0,NDTV 24x7
+#EXTVLCOPT:network-caching=1000
+http://ndtvstream-lh.akamaihd.net:80/i/ndtv_24x7_1@300633/master.m3u8
+#EXTINF:0,Raagam Radio
+#EXTVLCOPT:network-caching=1000
+http://airraagam-lh.akamaihd.net/i/airraagam_1@507820/master.m3u8
+#EXTINF:0,92 News
+#EXTVLCOPT:network-caching=1000
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:0,Eye 95 TV (US)
+#EXTVLCOPT:network-caching=1000
+http://cdn20.liveonlineservices.com/hls/eye95tv.m3u8
+#EXTINF:0,PTV News
+#EXTVLCOPT:network-caching=1000
+http://67.231.248.131:1935/live/PTVnews/chunklist_w1281891626.m3u8
+#EXTINF:0,Radio Farda
+#EXTVLCOPT:network-caching=1000
+http://rfe-lh.akamaihd.net/i/rfe_tvmc1@383622/master.m3u8
+#EXTINF:0,BBC
+#EXTVLCOPT:network-caching=1000
+http://bbcwshdlive01-lh.akamaihd.net/i/ptv_1@78015/master.m3u8
+#EXTINF:0,Al Hurra
+#EXTVLCOPT:network-caching=1000
+http://mbnhls-lh.akamaihd.net/i/MBN_1@118619/master.m3u8
+#EXTINF:0,Deutsche Welle
+#EXTVLCOPT:network-caching=1000
+http://dwstream2-lh.akamaihd.net/i/dwstream2_live@124400/master.m3u8
+#EXTINF:0,TRT
+#EXTVLCOPT:network-caching=1000
+http://trtcanlitv-lh.akamaihd.net/i/TRTARAPCA_1@181945/master.m3u8
+#EXTINF:0,ANN
+#EXTVLCOPT:network-caching=1000
+http://ns8.indexforce.com:1935/ann/ann/playlist.m3u8
+#EXTINF:0,Nabd Syria
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/akamaihd.m3u8?id=nabdsyria
+#EXTINF:0,Sharqiya News
+#EXTVLCOPT:network-caching=1000
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:0,Saudi 1
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/sauditv.m3u8?id=saudi1tv
+#EXTINF:0,Saudi 2 [Off]
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/sauditv.m3u8?id=saudi2tv
+#EXTINF:0,Saudi Documentary
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/sauditv.m3u8?id=thaqafiya
+#EXTINF:0,Masdar TV
+#EXTVLCOPT:network-caching=1000
+http://streamer12.elementssys.com:8080/SAUDI-Channels/MASDAR_TV/index.m3u8
+#EXTINF:0,Ajyal TV
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/sauditv.m3u8?id=ajyaltv
+#EXTINF:0,Al Arabiya
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/arabiya.m3u8?id=aa
+#EXTINF:0,Emarat TV
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/adtv.m3u8?id=abudhabi_alemarat
+#EXTINF:0,Dubai TV*
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/dubaitv.m3u8?id=dubaitv
+#EXTINF:0,Dubai One**
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/dubaitv.m3u8?id=dubaione
+#EXTINF:0,Dubai Zaman*
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/dubaitv.m3u8?id=dubaizaman
+#EXTINF:0,Sama Dubai*
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/dubaitv.m3u8?id=samadubai
+#EXTINF:0,Abu Dhabi TV
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/adtv.m3u8?id=abudhabi_aloula
+#EXTINF:0,Abu Dhabi Drama
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/adtv.m3u8?id=abudhabi_drama
+#EXTINF:0,Al Jazeera Documentary
+#EXTVLCOPT:network-caching=1000
+http://aljazeera-doc-apple-live.adaptive.level3.net/apple/aljazeera/hq-doc/800kStream.m3u8
+#EXTINF:0,KTV 1
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktv1live/ktv1.smil/playlist.m3u8
+#EXTINF:0,KTV 1*
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/ktv.m3u8?id=ktv1
+#EXTINF:0,KTV 2
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/ktv.m3u8?id=ktv2
+#EXTINF:0,KTV 2*
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktv2live/ktv2.smil/playlist.m3u8
+#EXTINF:0,KTV Al Arabi
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktvarabelive/karabe.smil/playlist.m3u8
+#EXTINF:0,KTV Plus
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktvpluslive/kplus.smil/playlist.m3u8
+#EXTINF:0,KTV Al Majlis
+#EXTVLCOPT:network-caching=1000
+https://svs.itworkscdn.net/ktvalmajlislive/kalmajlis.smil/playlist.m3u8
+#EXTINF:0,CBC
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/tele_du.m3u8?id=cbc&t=ar
+#EXTINF:0,Nessma*
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/akamaihd.m3u8?id=nessma
+#EXTINF:0,Al Nabaa
+#EXTVLCOPT:network-caching=1000
+http://www.elahmad.com/tv/m3u8/edgecastcdn.m3u8?id=nabaa_tv
+#EXTINF:0,Libya TV
+#EXTVLCOPT:network-caching=1000
+http://starmena.ercdn.net/libyaschannel/libyaschannel_480p.m3u8
+#EXTINF:0,RTV
+#EXTVLCOPT:network-caching=1000
+http://197.243.19.131:1935/rtv/rtv/chunklist_w2093872577.m3u8
+#EXTINF:0,MetroTV
+#EXTVLCOPT:network-caching=1000
+http://edge.metrotvnews.com:1935/live-edge/smil:metro.smil/playlist.m3u8
+#EXTINF:0,TV Edukasi
+#EXTVLCOPT:network-caching=1000
+http://118.98.221.131/live/smil:tvedukasi.smil/playlist.m3u8
+#EXTINF:0,CBS TV
+#EXTVLCOPT:network-caching=1000
+http://cbs-live.gscdn.com/cbs-live/cbs-live.stream/hasbahca.m3u8
+#EXTINF:0,KCTV
+#EXTVLCOPT:network-caching=1000
+http://122.202.129.136:1935/live/ch5/playlist.m3u8
+#EXTINF:0,KCTV-N
+#EXTVLCOPT:network-caching=1000
+http://122.202.129.136:1935/live/ch4/hasbahca.m3u8
+#EXTINF:0,TV Chosun
+#EXTVLCOPT:network-caching=1000
+http://live.chosun.gscdn.com/live/tvchosun1.stream/playlist.m3u8
+#EXTINF:0,CGTN
+#EXTVLCOPT:network-caching=1000
+http://live.cgtn.com/500/prog_index.m3u8
+#EXTINF:0,China Business Network
+#EXTVLCOPT:network-caching=1000
+http://ktv009.cdnak.ds.kylintv.net/nlds/kylin/cbn/as/live/cbn_3.m3u8
+#EXTINF:0,Mediacorp Channel 5
+#EXTVLCOPT:network-caching=1000
+http://tglch5-lh.akamaihd.net/i/channel5_fta@334581/master.m3u8
+#EXTINF:0,Mediacorp Channel 8
+#EXTVLCOPT:network-caching=1000
+http://tglch8-lh.akamaihd.net/i/channel8_fta@334582/master.m3u8
+#EXTINF:0,Mediacorp Channel U
+#EXTVLCOPT:network-caching=1000
+http://tglchu-lh.akamaihd.net/i/channelu_fta@334583/master.m3u8
+#EXTINF:0,SET TV
+#EXTVLCOPT:network-caching=1000
+http://livestream.vnvn.net/hls-live/livepkgr/_definst_/settv574-1/settv574-1.m3u8
+#EXTINF:0,Panda Cam 1
+#EXTVLCOPT:network-caching=1000
+http://160.111.252.72:1935/live_edge_panda/smil:panda02_all.smil/playlist.m3u8
+#EXTINF:0,Panda Cam 2
+#EXTVLCOPT:network-caching=1000
+http://160.111.252.72:1935/live_edge_panda/smil:panda03_all.smil/playlist.m3u8
+#EXTINF:0,DC Eagle Cam
+#EXTVLCOPT:network-caching=1000
+http://americaneagle-lh.akamaihd.net:80/i/AEF_DC1@31049/master.m3u8
+#EXTINF:0,Ft. Lauderdale Marina
+#EXTVLCOPT:network-caching=1000
+http://video3.earthcam.com:1935/fecnetwork/8891.flv/chunklist.m3u8
+#EXTINF:0,Key West - Sloppy Joe's (Duval St.)
+#EXTVLCOPT:network-caching=1000
+http://wowza2.floridakeysmedia.com:1935/liveduvalstreet/liveduvalstreet.stream/chunklist_w634624487.m3u8
+#EXTINF:0,NYC - Charging Bull
+#EXTVLCOPT:network-caching=1000
+http://video3.earthcam.com:1935/fecnetwork/chargingbull.flv/chunklist.m3u8
+#EXTINF:0,NYC - High Line
+#EXTVLCOPT:network-caching=1000
+http://video3.earthcam.com:1935/fecnetwork/7384.flv/chunklist.m3u8
+#EXTINF:0,Toronto - CN Tower 1
+#EXTVLCOPT:network-caching=1000
+http://video3.earthcam.com:1935/fecnetwork/9299.flv/chunklist.m3u8
+#EXTINF:0,Toronto - CN Tower 2
+#EXTVLCOPT:network-caching=1000
+http://video3.earthcam.com:1935/fecnetwork/9298.flv/chunklist.m3u8
+#EXTINF:0,~ World News ~
+#EXTVLCOPT:network-caching=1000
+http://bbcwssc.ic.llnwd.net/stream/bbcwssc_mp1_ws-einws_backup
+#EXTINF:0,Radio Capital TiVu
+#EXTVLCOPT:network-caching=1000
+http://capital-live-tv-01-hls.akamai.media.kataweb.it/i/CapitalTv_1@183098/master.m3u8
+#EXTINF:0,Augsburg TV
+#EXTVLCOPT:network-caching=1000
+http://augsburgtv.iptv-playoutcenter.de:1935/augsburgtv/augsburgtv.stream_1/playlist.m3u8
+#EXTINF:0,Brazil 4 FTA
+#EXTVLCOPT:network-caching=1000
+http://media01.s12.com.br:1935/live/redegospel/livestream.m3u8
+#EXTINF:0,Carina TV
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/carinatv/mp4:carinatv/playlist.m3u8
+#EXTINF:0,CATHOLIC TV
+#EXTVLCOPT:network-caching=1000
+http://catholictvhd-lh.akamaihd.net:80/i/ctvhd_1@88148/index_1_av-p.m3u8
+#EXTINF:0,Chile 5 FTA
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_360p/sat.m3u8
+#EXTINF:0,Company TV
+#EXTVLCOPT:network-caching=1000
+http://wma10.fluidstream.net/CompanyTV/_definst_/mp4:livestream_720p/playlist.m3u8
+#EXTINF:0,Credo TV
+#EXTVLCOPT:network-caching=1000
+http://cdn.credonet.tv:1935/ctv/smil:livecredo.smil/playlist.m3u8
+#EXTINF:0,Das Erste
+#EXTVLCOPT:network-caching=1000
+http://live-lh.daserste.de/i/daserste_de@91204/index_184_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,Das Erste (Germany)
+#EXTVLCOPT:network-caching=1000
+http://daserste_live-lh.akamaihd.net/i/daserste_de@91204/master.m3u8
+#EXTINF:0,Daystar
+#EXTVLCOPT:network-caching=1000
+https://bcsecurelivehls-i.akamaihd.net/hls/live/261547/1539097700001/master.m3u8
+#EXTINF:0,Deutsche Welle (DE)
+#EXTVLCOPT:network-caching=1000
+http://dwstream6-lh.akamaihd.net/i/dwstream6_live@123962/master.m3u8
+#EXTINF:0,Deutsche Welle (USA)
+#EXTVLCOPT:network-caching=1000
+http://dwstream5-lh.akamaihd.net/i/dwstream5_live@124540/master.m3u8
+#EXTINF:0,Djing Dance Floor Music
+#EXTVLCOPT:network-caching=1000
+http://djing.com/tv/dancefloor.m3u8
+#EXTINF:0,Djing Hits
+#EXTVLCOPT:network-caching=1000
+http://www.djing.com/tv/04.m3u8
+#EXTINF:0,Donau TV
+#EXTVLCOPT:network-caching=1000
+http://donautv.iptv-playoutcenter.de:1935/donautv/donautv.stream_2/playlist.m3u8
+#EXTINF:0,Grand Lille TV
+#EXTVLCOPT:network-caching=1000
+http://str81.creacast.com/grandlilletv/high/playlist.m3u8
+#EXTINF:0,History Lab
+#EXTVLCOPT:network-caching=1000
+http://wma10.fluidstream.net:1935/HistoryLab/livestream/playlist.m3u8
+#EXTINF:0,HIT Channel (Ru)
+#EXTVLCOPT:network-caching=1000
+http://hithd.camsh.orsk.ru/hls/hithd.m3u8
+#EXTINF:0,hr (Ger)
+#EXTVLCOPT:network-caching=1000
+http://live1_hr-lh.akamaihd.net/i/hr_fernsehen@75910/master.m3u8
+#EXTINF:0,HSE24
+#EXTVLCOPT:network-caching=1000
+http://c17001-l.z.core.cdn.streamfarm.net/10018xhse24/smil:classicmobile.smil/chunklist-b500.m3u8
+#EXTINF:0,HSE24 Extra
+#EXTVLCOPT:network-caching=1000
+http://c17001-l.z.core.cdn.streamfarm.net/10019xhse24ext/smil:extramobile.smil/chunklist-b500.m3u8
+#EXTINF:0,INFO WARS
+#EXTVLCOPT:network-caching=1000
+http://infowarslive-lh.akamaihd.net:80/i/infowarslivestream_1@353459/master.m3u8
+#EXTINF:0,IRC TV
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/irctv/mp4:irctv/playlist.m3u8
+#EXTINF:0,Israel 2 FTA
+#EXTVLCOPT:network-caching=1000
+http://keshethlslive-lh.akamaihd.net/i/c2n_1@195269/master.m3u8
+#EXTINF:0,JuCeTV US
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN03_delivery@186241/master.m3u8
+#EXTINF:0,Kontra Channel (Gr)
+#EXTVLCOPT:network-caching=1000
+http://flashcloud.mediacdn.com/live/kontratv/playlist.m3u8
+#EXTINF:0,Love World TV
+#EXTVLCOPT:network-caching=1000
+http://154.obj.netromedia.net:80/LoveWorldtv/LoveWorldtv/playlist.m3u8
+#EXTINF:0,Radio Contact Vision
+#EXTVLCOPT:network-caching=1000
+http://contact-lh.akamaihd.net/i/CONTACT_1@321283/index_1200_av-p.m3u8
+#EXTINF:0,Radio Monte Carlo TV
+#EXTVLCOPT:network-caching=1000
+http://fms.105.net:1935/live/rmc1/playlist.m3u8
+#EXTINF:0,RADIO U TV
+#EXTVLCOPT:network-caching=1000
+http://cdn-live-egress.rbmtv.com/rightbrainmedia-live-109/mp4:radioutv2/playlist.m3u8
+#EXTINF:0,Rai 5
+#EXTVLCOPT:network-caching=1000
+http://b2.stream12.rai.it/live/rai5.smil/playlist.m3u8
+#EXTINF:0,RE TV (Latv)
+#EXTVLCOPT:network-caching=1000
+http://edge-telia2.tiesraides.lv/live/retv.lv.1_1/playlist.m3u8
+#EXTINF:0,SKY TG24 Italy
+#EXTVLCOPT:network-caching=1000
+http://skyianywhere2-i.akamaihd.net/hls/live/200275/tg24/playlist.m3u8
+#EXTINF:0,Smile of a Child
+#EXTVLCOPT:network-caching=1000
+http://acaooyalahd2-lh.akamaihd.net/i/TBN04_delivery@186242/master.m3u8
+#EXTINF:0,TSN Tele Sondrio News (It)
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it/tsn/tsn_mobile/playlist.m3u8
+#EXTINF:0,TV 10 Sweden
+#EXTVLCOPT:network-caching=1000
+http://cdn-kanal10.crossnet.net/kanal10//mpegts.stream/playlist.m3u8
+#EXTINF:0,Tv Aktuelle DE
+#EXTVLCOPT:network-caching=1000
+http://tvaktuellr.iptv-playoutcenter.de:1935/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
+#EXTINF:0,TV Kujawy
+#EXTVLCOPT:network-caching=1000
+http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
+#EXTINF:0,TV Oberfranken DE
+#EXTVLCOPT:network-caching=1000
+http://tvoberfranken.iptv-playoutcenter.de:1935/tvoberfranken/tvoberfranken.stream_1/chunklist_w1855878409.m3u8
+#EXTINF:0,TV Torun
+#EXTVLCOPT:network-caching=1000
+http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
+#EXTINF:0,TV TRWAM
+#EXTVLCOPT:network-caching=1000
+http://trwamtv.live.e55-po.insyscd.net/trwamtv.smil/playlist.m3u8
+#EXTINF:0,VISUAL RADIO
+#EXTVLCOPT:network-caching=1000
+http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
+#EXTINF:0,Zoom
+#EXTVLCOPT:network-caching=1000
+http://zoomweblive-lh.akamaihd.net/i/Zoomweb_1@348071/master.m3u8
+#EXTINF:0,Latinos:Melody Channel
+#EXTVLCOPT:network-caching=1000
+http://186.155.200.118:1935/live/MelodyChannel/playlist.m3u8?iptvgratis?Latinos.m3u8
+#EXTINF:0,USA:CBN News
+#EXTVLCOPT:network-caching=1000
+http://cbsnewshd-lh.akamaihd.net/i/CBSNHD_7@199302/master.m3u8?
+#EXTINF:0,TANGO ARMGENITA
+#EXTVLCOPT:network-caching=1000
+http://radios.argentina.fm:9270/stream
+#EXTINF:0,QUIMBAYA ST
+#EXTVLCOPT:network-caching=1000
+http://195.154.133.107:8396/;
+#EXTINF:0,LA MEGA BOG
+#EXTVLCOPT:network-caching=1000
+http://live4.rcnmundo.com/lamega.mp3
+#EXTINF:0,RUMBA ST B0G
+#EXTVLCOPT:network-caching=1000
+http://live4.rcnmundo.com/rumba.mp3
+#EXTINF:0,TV PERu (Lima #EXTVLCOPT:network-caching=1000
+https://cdnh4.iblups.com/hls/OVJNKV4pSr.m3u8
+#EXTINF:0,Poder Judicial TV [HD]
+#EXTVLCOPT:network-caching=1000
+http://unlimited2-cl.digitalproserver.com/judicial2/judicial2.smil/playlist.m3u8
+#EXTINF:0,Kino (miercoles y domingo) [SD]
+#EXTVLCOPT:network-caching=1000
+http://unlimited2-cl.digitalproserver.com/loteria/loteria.smil/playlist.m3u8
+#EXTINF:0,El Pinguino [SD] (Punta Arenas)
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_360p/livestream.m3u8
+#EXTINF:0,El Pinguino [HD] (Punta Arenas)
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_720p/livestream.m3u8
+#EXTINF:0,Multimedios Monterrey [SD]
+#EXTVLCOPT:network-caching=1000
+http://multimedioshls-i.akamaihd.net/hls/live/223741/57828478001-3/master.m3u8
+#EXTINF:0,Toonami
+#EXTVLCOPT:network-caching=1000
+http://54.255.155.24:1935/Live/_definst_/amlst:sweetbcha1novD327L240P/playlist.m3u8
+#EXTINF:0,DOMINICANA:CANAL 5
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?
+#EXTINF:0,CANAL CAPITAL
+#EXTVLCOPT:network-caching=1000
+http://us-b2-p-e-sx6.cdn.mdstrm.com/live-stream/57d01d6c28b263eb73b59a5a/publish/media_500.m3u8?dnt=true&es=us-b2-p-e-
+#EXTINF:0,WORLD NEWS:CGTN (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://live.cgtn.com/1000/prog_index.m3u8
+#EXTINF:0,USA:AKC TV
+#EXTVLCOPT:network-caching=1000
+https://video.blivenyc.com/broadcast/prod/2061/22/file-3192k.m3u8
+#EXTINF:0,USA:Cheddar Big News
+#EXTVLCOPT:network-caching=1000
+https://wowzaprod124-i.akamaihd.net/hls/live/505691/261805b7/playlist.m3u8
+#EXTINF:0,CHILE:Trailer TV Kids
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/trailertvkids/smil:trailertvkids.smil/chunklist_w194535224_b650000_sleng.m3u8?
+#EXTINF:0,ECUADOR:Centro
+#EXTVLCOPT:network-caching=1000
+http://tvpremiumhd.club/lista-gratuita/195925/tv/live.php?id=ott.streann.com/loadbalancer/services/public/channels-
+#EXTINF:0,COLOMBIA:Son Popular
+#EXTVLCOPT:network-caching=1000
+http://tvpremiumhd.club/lista-gratuita/195925/tv/live.php?id=66.240.236.25/hls-
+#EXTINF:0,CYE: FaShion 4K(test(
+#EXTVLCOPT:network-caching=1000
+http://persik.by/stream/5773/290460/10317.m3u8
+#EXTINF:0,CINE: EUROCHANNEL
+#EXTVLCOPT:network-caching=1000
+http://3-120heat.pulsedmedia.com/public-llave1/list/public/eurochannel.php/%20index.m3u8
+#EXTINF:0,DISTRITO COMEDIA
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(DISTRITO_COMEDIA)/index.m3u8
+#EXTINF:0,UNICABLE
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(UNICABLE_HD)/index.m3u8
+#EXTINF:0,TDN
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(TDN)/index.m3u8
+#EXTINF:0,UNIVISION_TDN
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(UNIVISION_TDN)/index.m3u8
+#EXTINF:0,ATRES_SERIES
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(ATRES_SERIES)/index.m3u8
+#EXTINF:0,SPACE HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(SPACE)/Stream(06)/index.m3u8
+#EXTINF:0,Canal 5 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(XHGC)/Stream(06)/index.m3u8
+#EXTINF:0,F1 Latinoamerica
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(CANAL_F1_LATAM)/index.m3u8
+#EXTINF:0,13 TV
+#EXTVLCOPT:network-caching=1000
+https://streaming.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/mobile/chunklist_w697460276.m3u8
+#EXTINF:0,Efekto Tv HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net:80/i/004rss0k8_1@301782/index_1_av-p.m3u8
+#EXTINF:0,Trailer Tv
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/trailertv/smil:trailertv.smil/playlist.m3u8?xtreamiptv.m3u8
+#EXTINF:0,NICK
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(NICK_HD)/index.m3u8
+#EXTINF:0,Capital 21 Mexico City
+#EXTVLCOPT:network-caching=1000
+http://wowzaprod158-i.akamaihd.net/hls/live/595142/a9251b55/playlist.m3u8?set-akamai-hls-revision=5&set-cc-attribute=cc
+#EXTINF:0,Multimedios Monterrey
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist_400/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:0,Canal Once
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr2/smil:internacional.smil/chunklist_w2131787481_b1300000_slesp.m3u8
+#EXTINF:0,ColorVision
+#EXTVLCOPT:network-caching=1000
+http://ss2.domint.net:2138//cvh_str/colorvisionhd/chunklist_w1806822451.m3u8
+#EXTINF:0,MLB
+#EXTVLCOPT:network-caching=1000
+http://mlblive-akc.mlb.com/ls01/mlbam/mlb_network/NETWORK_LINEAR_1/master_wired.m3u8
+#EXTINF:0,Multimedios Laguna | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist_1200/57bf686a61ff39e1085d43e1.m3u8
+#EXTINF:0,Ultra TV Puebla | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://180ce25c70.site.internapcdn.net/puebla_live/chunklist.m3u8
+#EXTINF:0,Ultra TV Aguacalientes | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://180ce25c70.site.internapcdn.net/aguascalientes_live/chunklist.m3u8
+#EXTINF:0,Canal Once IPN  Int. | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr2/smil:internacional.smil/playlist.m3u8
+#EXTINF:0,Canal 20 Zacatecas | SD
+#EXTVLCOPT:network-caching=1000
+http://wowza.zuperdns.net:1935/zuperhosting.live.grupob.canal20zacatecas/smil:livestream.smil/playlist.m3u8
+#EXTINF:0,RCG 2 | SD
+#EXTVLCOPT:network-caching=1000
+http://wowzacontrol.com:1936/stream23/stream23/playlist.m3u8
+#EXTINF:0,Canal Once Nacional
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr/smil:nacional.smil/playlist.m3u8
+#EXTINF:0,Trecevision Yucatan
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/trecevision/videotrecevision/playlist.m3u8
+#EXTINF:0,TVP Los Mochis
+#EXTVLCOPT:network-caching=1000
+https://5a3911d64928b.streamlock.net/gpacifico2/smil:mochis.smil/playlist.m3u8
+#EXTINF:0,TVP Cd. Obregon
+#EXTVLCOPT:network-caching=1000
+https://5a3911d64928b.streamlock.net/gpacifico3/smil:obregon.smil/playlist.m3u8
+#EXTINF:0,TVR
+#EXTVLCOPT:network-caching=1000
+https://unlimited2-cl.dps.live/tvr/tvr.smil/playlist.m3u8
+#EXTINF:0,Maxima Tv HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://190.107.176.55:1935/live/maxima-fm/playlist.m3u8?xtreamiptv.m3u8
+#EXTINF:0,VC Online HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://593b04c4c5670.streamlock.net/8068/8068/chunklist_w2070277572.m3u8
+#EXTINF:0,TVN SERVICIOS 3
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/5a0471c2f8692a092d436768.m3u8
+#EXTINF:0,TVN SERVICIOS 4
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/5a047aaeb9d0b50a8d1c36a6.m3u8
+#EXTINF:0,AM Canal
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl/amtv/live1/tracks-v1a1/rewind-999999.m3u8?fluxustv.m3u8
+#EXTINF:0,Contivision Constitucion
+#EXTVLCOPT:network-caching=1000
+https://unlimited4-cl.dps.live/contivision/contivision.smil/playlist.m3u8
+#EXTINF:0,Desierto TV
+#EXTVLCOPT:network-caching=1000
+http://unlimited6-cl.dps.live/desiertotv/desiertotv.smil/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,Gracia TV
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl/graciatv/live1/index.m3u8?fluxustv.m3u8
+#EXTINF:0,Radio Camila
+#EXTVLCOPT:network-caching=1000
+http://190.107.176.55:1935/live/archi-camila/chunklist_w555256191.m3u8?fluxustv.m3u8
+#EXTINF:0,Radio Polar
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/live/archi-polar/playlist.m3u8
+#EXTINF:0,Soberania TV
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/live/soberania/chunklist_w1320335487.m3u8?fluxustv.m3u8
+#EXTINF:0,TecTV (Opt-1)
+#EXTVLCOPT:network-caching=1000
+http://190.107.176.55:1935/live/tec-tv/chunklist_w1055014753.m3u8?fluxustv.m3u8
+#EXTINF:0,TecTV (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/live/tec-tv/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,TVR
+#EXTVLCOPT:network-caching=1000
+https://unlimited2-cl.dps.live/tvr/tvr.smil/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,Universidad Autonoma TV
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl/tvautonoma/live1/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,MLB Network
+#EXTVLCOPT:network-caching=1000
+http://mlblive-akc.mlb.com/ls01/mlbam/mlb_network/NETWORK_LINEAR_1/master_mobile.m3u8?xtreamiptv.m3u8
+#EXTINF:0,Travel HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://31.13.223.104:1935/travel/community.stream/playlist.m3u8?xtreamiptv.m3u8
+#EXTINF:0,Latinos UP Tv
+#EXTVLCOPT:network-caching=1000
+https://5b38ce71f1f00.streamlock.net/8080/8080/chunklist_w6042364.m3u8
+#EXTINF:0,Telemundo Full HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://6bc79edb.ulkakak.pw/iptv/CHPLNSPSC3DXKY/1080/index.m3u8
+#EXTINF:0,USA:Atlanta Channel
+#EXTVLCOPT:network-caching=1000
+http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chucklist.m3u8
+#EXTINF:0,Newsmax TV
+#EXTVLCOPT:network-caching=1000
+http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:0,CMC(USA)
+#EXTVLCOPT:network-caching=1000
+http://cmctv.ios.internapcdn.net/cmctv_vitalstream_com/live_1/CMCUSA/CCURstream0.m3u8
+#EXTINF:0,SkyNews
+#EXTVLCOPT:network-caching=1000
+http://skydvn-nowtv-atv-prod.skydvn.com/atv/skynews/1404/live/07.m3u8
+#EXTINF:0,LATINOS:Tv Marti
+#EXTVLCOPT:network-caching=1000
+http://ocb-lh.akamaihd.net/i/ocb_mpls_tvmc1@383606/index_0540_av-b.m3u8?sd=10&rebase=on
+#EXTINF:0,Weather Channel
+#EXTVLCOPT:network-caching=1000
+http://weather-lh.akamaihd.net/i/twc_1@92006/master.m3u8?
+#EXTINF:0,Smart TV (Family) (US) (English)
+#EXTVLCOPT:network-caching=1000
+http://telvuehls_t01587-i.akamaihd.net/hls/live/215638/T01587-slstv/playlist.m3u8
+#EXTINF:0,The Weather Channel (News) (US) (English)
+#EXTVLCOPT:network-caching=1000
+http://weather-lh.akamaihd.net/i/twc_1@92006/master.m3u8
+#EXTINF:0,Weather Nation (News) (US) (English)
+#EXTVLCOPT:network-caching=1000
+http://cdnapi.kaltura.com/p/931702/sp/93170200/playManifest/entryId/1_oorxcge2/format/applehttp/protocol/http/uiConfId/28428751/a.m3u8
+#EXTINF:0,Sky News
+#EXTVLCOPT:network-caching=1000
+http://skydvn-nowtv-atv-prod.skydvn.com/atv/skynews/1404/live/04.m3u8
+#EXTINF:0,Bloomberg TV US | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveproduseast.global.ssl.fastly.net/btv/desktop/us_live.m3u8
+#EXTINF:0,Music Channels:Retro Music
+#EXTVLCOPT:network-caching=1000
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w1397767252.m3u8
+#EXTINF:0,Entertainment TV:Comet (Geo)
+#EXTVLCOPT:network-caching=1000
+https://usgeowall.sinclairstoryline.com/channel/3e45c6b5354a40f787e0b2aadb0f5d6a.m3u8
+#EXTINF:0,Entertainment TV:Charge (Geo)
+#EXTVLCOPT:network-caching=1000
+https://usgeowall.sinclairstoryline.com/channel/37eb732888614810b512fdd82604244e.m3u8?tc=1&exp=1614631202&rn=528705889&ct=c&cid=37eb732888614810b512fdd82604244e&ad=charge&repl=aboi&ad.adUnit=%2FCHARGE%2FLivestream_midroll&ad.ad_rule=1&ad.pmad=12&ad.output=xml_vmap1&sig=596abbe61f64d7aee834b410de6f14788c26ccd05d2fc7962d0b51f1bd507828
+#EXTINF:0,24/7 Channels:DC Eagle Cam A
+#EXTVLCOPT:network-caching=1000
+https://americaneagle-lh.akamaihd.net/i/AEF_DC1@31049/master.m3u8
+#EXTINF:0,24/7 Channels:DC Eagle Cam B
+#EXTVLCOPT:network-caching=1000
+https://americaneagle-lh.akamaihd.net/i/AEF_DC2@31050/master.m3u8
+#EXTINF:0,Music Channels:MC Play Main
+#EXTVLCOPT:network-caching=1000
+http://edge.music-choice-play-chaina1.top.comcast.net/PlayMetadataInserter/play/chunklist.m3u8
+#EXTINF:0,News Channels:France 24
+#EXTVLCOPT:network-caching=1000
+http://f24hls-i.akamaihd.net/hls/live/221193/F24_EN_LO_HLS/master_900.m3u8
+#EXTINF:0,TELE RED
+#EXTVLCOPT:network-caching=1000
+http://k4.usastreams.com/Telesistemas/Telesistemas/playlist.m3u8
+#EXTINF:0,PYC TELEVISIÓN
+#EXTVLCOPT:network-caching=1000
+http://video.usatelk.com:1935/canal15/canal15/playlist.m3u8
+#EXTINF:0,CANAL 11 MEXICO
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr2/smil:internacional.smil/chunklist_w1339977921_b1300000_slesp.m3u8
+#EXTINF:0,CANAL ONCE
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr2/smil:internacional.smil/chunklist_w88942915_b1300000_slesp.m3u8
+#EXTINF:0,PIGUINO TV HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://streaming.elpinguino.com:1935/live/pinguinotv_720p/playlist.m3u8
+#EXTINF:0,TELEMAX ARG
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/smil:tlx.smil/master.m3u8
+#EXTINF:0,NEX TV
+#EXTVLCOPT:network-caching=1000
+http://198.1.117.5:1935/live/livestream/chunklist_w1290911642.m3u8
+#EXTINF:0,INFANTILES:Trailer Tv Kids
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/trailertvkids/smil:trailertvkids.smil/chunklist_w194535224_b650000_sleng.m3u8
+#EXTINF:0,ENTRETENIMIENTO:Trailer Tv
+#EXTVLCOPT:network-caching=1000
+http://evo.eltelon.com:1935/trailertv/smil:trailertv.smil/playlist.m3u8
+#EXTINF:0,ENTRETENIMIENTO:Tv Pop
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl:80/tvpop/live1/index.m3u8
+#EXTINF:0,ENTRETENIMIENTO:MEGA
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/index_1_av-b.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,ENTRETENIMIENTO:NEOX
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/index_1_av-b.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,ENTRETENIMIENTO:NOVA
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/index_1_av-b.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,MODA:HD Fashion
+#EXTVLCOPT:network-caching=1000
+http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8
+#EXTINF:0,NOTICIAS:Efekto TV
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net:80/i/004rss0k8_1@301782/index_3_av-p.m3u8
+#EXTINF:0,LATINOS:Canal Trece
+#EXTVLCOPT:network-caching=1000
+http://live247tv.com:1935/worodtcanal13/worodtcanal13/playlist.m3u8
+#EXTINF:0,CHILE:Tv Senado 1 HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=tvsenado-hd
+#EXTINF:0,ARGENTINA:Canal Provincial
+#EXTVLCOPT:network-caching=1000
+http://www.trimi.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:0,COLOMBIA:Canal Capital HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://mdstrm.com/live-stream-playlist/57d01d6c28b263eb73b59a5a.m3u8
+#EXTINF:0,PERU:Antares TV
+#EXTVLCOPT:network-caching=1000
+http://173.192.105.252:1935/iptvantares/liveantarestv/playlist.m3u8
+#EXTINF:0,MEXICO:Efekto Tv HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net:80/i/004rss0k8_1@301782/index_1_av-p.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,MEXICO:Efekto Tv SD
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net:80/i/004rss0k8_1@301782/index_3_av-p.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,DJING
+#EXTVLCOPT:network-caching=1000
+http://www.djing.com/tv/ibiza.m3u8
+#EXTINF:0,MULTIMEDIOS
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?CeceGeek.m3u8
+#EXTINF:0,Canal 5
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(XHGC)/index.m3u8
+#EXTINF:0,MTV LIVE
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(MTV_Live_HD)/index.m3u8
+#EXTINF:0,Bloomberg TV Europe | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveprodeuwest.global.ssl.fastly.net/btv/desktop/eu_live.m3u8
+#EXTINF:0,Bloomberg TV Asia | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveprodapnortheast.global.ssl.fastly.net/btv/desktop/ap_live.m3u8
+#EXTINF:0,Bloomberg TV Politics Live Event | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveproduseast.global.ssl.fastly.net/btv/desktop/us_politics.m3u8
+#EXTINF:0,Bloomberg TV US Live Event | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveproduseast.akamaized.net/btv/desktop/us_event.m3u8
+#EXTINF:0,Bloomberg TV EMEA Live Event | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveprodeuwest.global.ssl.fastly.net/btv/desktop/eu_event.m3u8
+#EXTINF:0,Bloomberg TV Asia Live Event | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://liveprodapnortheast.global.ssl.fastly.net/btv/desktop/ap_event.m3u8
+#EXTINF:0,TV5 Monde Info | FHD
+#EXTVLCOPT:network-caching=1000
+http://v3plusinfo247hls-i.akamaihd.net/hls/live/218877/v3plusinfo247hls/index.m3u8
+#EXTINF:0,NHK World (Alt)| HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://b-nhkwtvglobal-i.akamaihd.net/hls/live/263941-b/nhkwtvglobal/index.m3u8
+#EXTINF:0,tvg-logo=52r9Jrf.jpg group-title=Canales Italianos Sky TG24 | SD
+#EXTVLCOPT:network-caching=1000
+http://skyianywhere2-i.akamaihd.net:80/hls/live/200275/tg24/stream6/streamPlaylist.m3u8
+#EXTINF:0,group-title=Canales COSTA RICA
+#EXTVLCOPT:network-caching=1000
+http://www.imagenesmedicas.cr/web/wp-content/uploads/2015/05/Teletica-1.jpg%22
+#EXTINF:0,canal once
+#EXTVLCOPT:network-caching=1000
+http://live.canaloncelive.tv:1935/livepkgr2/smil:internacional.smil/chunklist_w1790447454_b1300000_slesp.m3u8
+#EXTINF:0,TeleSafor
+#EXTVLCOPT:network-caching=1000
+http://video.telesafor.com/hls/video_low.m3u8
+#EXTINF:0,TeleSafor | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://video.telesafor.com/hls/video_high.m3u8
+#EXTINF:0,TRO Soyuz
+#EXTVLCOPT:network-caching=1000
+http://live2.mediacdn.ru/sr1/tro/playlist.m3u8
+#EXTINF:0,Tropicales
+#EXTVLCOPT:network-caching=1000
+http://i.imgur.com/BTiGp2B.png?tecnotv%22,Tropicales
+#EXTINF:0,dxtv
+#EXTVLCOPT:network-caching=1000
+http://186.33.227.198/DXTV/smil:DXTV.smil/master.m3u8
+#EXTINF:0,CANAL 2
+#EXTVLCOPT:network-caching=1000
+http://bcliveuniv-lh.akamaihd.net/i/iptv2_1@194050/master.m3u8
+#EXTINF:0,CANAL 11
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/index_4_av-b.m3u8?sd=10&rebase=on%20WMega%E2%80%9D
+#EXTINF:0,CANAL 12
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/index_4_av-b.m3u8?sd=10&rebase=on%20VNova%E2%80%9D
+#EXTINF:0,group-title=CANALES PANAMA
+#EXTVLCOPT:network-caching=1000
+http://cdnlive.medcom.com.pa/medcom-livestream/eco-live/eco-live/streamout-480p/chunks.m3u8
+#EXTINF:0,Nova
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/index_4_av-b.m3u8?sd=10&rebase=oN
+#EXTINF:0,NEOX
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/index_4_av-b.m3u8?www.tecnotv.info?
+#EXTINF:0,ATVHD
+#EXTVLCOPT:network-caching=1000
+http://85.132.81.184:8080/atv/index.m3u8
+#EXTINF:0,group-title=ESPAÑA La Sexta
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/lasexta/lasexta_1@35272/index_3_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,15TV Sabinas
+#EXTVLCOPT:network-caching=1000
+http://live.gvstream.net:554/e-tv-video/play.stream/playlist.m3u8
+#EXTINF:0,TVN Nicaragua
+#EXTVLCOPT:network-caching=1000
+http://162.244.81.181:1935/live//Stream1/playlist.m3u8
+#EXTINF:0,Efekto TV HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net:80/i/004rss0k8_1@301782/index_3_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,CANAL 11
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/index_4_av-b.m3u8?sd=10&rebase=on%20WMega%EF%BF%BD
+#EXTINF:0,CANAL 12
+#EXTVLCOPT:network-caching=1000
+http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/index_4_av-b.m3u8?sd=10&rebase=on%20VNova%EF%BF%BD
+#EXTINF:0,Ocho TV
+#EXTVLCOPT:network-caching=1000
+http://bcliveuniv-lh.akamaihd.net/i/Live_1@170324/index_2200_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,Efekto TV
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net/i/004rss0k8_1@301782/index_2_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,Power HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://wowza.telpin.com.ar:1935/live-powerTV/power.stream/playlist.m3u8
+#EXTINF:0,TEN HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://stream.grupoabchn.com:1935/TENHD/smil:TENLive.smil/playlist.m3u8
+#EXTINF:0,Carolina TV
+#EXTVLCOPT:network-caching=1000
+http://unlimited1-us.dps.live/carolinatv/carolinatv.smil/playlist.m3u8
+#EXTINF:0,Portal Foxmix
+#EXTVLCOPT:network-caching=1000
+http://tv.portalfoxmix.club:1935/portalfoxmix/portalfoxmix/playlist.m3u8
+#EXTINF:0,Microvision
+#EXTVLCOPT:network-caching=1000
+http://190.103.183.24:1935/live/MicroHD/chunklist_w1105794626.m3u8
+#EXTINF:0,Naranja TV
+#EXTVLCOPT:network-caching=1000
+http://ciez45.live.cloud.influxis.com/ciez45/NaranjaTV/playlist.m3u8
+#EXTINF:0,Bolivia TV
+#EXTVLCOPT:network-caching=1000
+http://api.new.livestream.com/accounts/10468276/events/3485826/live.m3u8
+#EXTINF:0,ATB
+#EXTVLCOPT:network-caching=1000
+http://stmv1.questreaming.com/atb/atb/playlist.m3u8?wowzasessionid=Zoiper%20Click2Dial658130495ES
+#EXTINF:0,Telesur
+#EXTVLCOPT:network-caching=1000
+http://k3.usastreams.com:1935/telesur/telesur/playlist.m3u8
+#EXTINF:0,PAT (La Paz)
+#EXTVLCOPT:network-caching=1000
+http://192.99.38.174:1935/patbolivia/patlapaz/chunklist_w829041430.m3u8
+#EXTINF:0,PAT (Sta Cruz)
+#EXTVLCOPT:network-caching=1000
+http://192.99.38.174:1935/patbolivia/patsantacruz/chunklist_w1240338700.m3u8
+#EXTINF:0,Power HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://bit.ly/2AypCug
+#EXTINF:0,NexTV
+#EXTVLCOPT:network-caching=1000
+http://198.1.117.5:1935/live/livestream/chunklist_w1290911642.m3u8?
+#EXTINF:0,UA TELEVISION CHILE
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl/tvautonoma/live1/tracks-v1a1/rewind-999999.m3u8
+#EXTINF:0,AZ HONDURAS
+#EXTVLCOPT:network-caching=1000
+http://aztecalive-lh.akamaihd.net/i/0dcqjxkgx_1@502208/index_1_av-p.m3u8?sd=10&rebase=on
+#EXTINF:0,Planeta HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://84.43.207.130/planetahd/planetahd.m3u8
+#EXTINF:0,TV Noticias 7.3
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIPE0002&mode=12
+#EXTINF:0,TV Peru
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIPE0003&mode=12
+#EXTINF:0,WORO-TV Teleoro Canal 13*
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIPR0008&mode=12
+#EXTINF:0,Azteca
+#EXTVLCOPT:network-caching=1000
+http://aztecalive-lh.akamaihd.net/i/0dcqjxkgx_1@502208/master.m3u8
+#EXTINF:0,Teleceiba Canal 7
+#EXTVLCOPT:network-caching=1000
+http://190.11.224.14:8134/liveevent.m3u8
+#EXTINF:0,24 Horas [SD]
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist-v/53443c472c6e89675103cc4c.m3u8
+#EXTINF:0,Umag TV [SD] (Punta Arenas)
+#EXTVLCOPT:network-caching=1000
+http://cl.origin.grupoz.cl:1935/tser5/live/playlist.m3u8
+#EXTINF:0,Canal 13 TV
+#EXTVLCOPT:network-caching=1000
+http://streaming.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/mobile/.m3u8
+#EXTINF:0,Deutsche Welle Latino
+#EXTVLCOPT:network-caching=1000
+http://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/master.m3u8
+#EXTINF:0,Canal BHtv
+#EXTVLCOPT:network-caching=1000
+http://cdn2.ujjina.com:1935/iptvbhtv/livebhtvtv/playlist.m3u8?iptvgratis?chile.m3u8
+#EXTINF:0,ENTRETENIMIENTO:TEN Canal 10 (Honduras)
+#EXTVLCOPT:network-caching=1000
+http://stream.grupoabchn.com:1935/TENHD/TENLive.smil/chunklist_w1445105875_b1848000.m3u8
+#EXTINF:0,ARGENTINA:Telpin
+#EXTVLCOPT:network-caching=1000
+http://201.219.100.30:1935/telpintv/ttv.stream_360p/playlist.m3u8
+#EXTINF:0,CANAL WOW
+#EXTVLCOPT:network-caching=1000
+http://cdn.elsalvadordigital.com:1935/wowtv/wowtv/playlist.m3u8?JoCaRoIPTV.m3u8
+#EXTINF:0,WOW TV
+#EXTVLCOPT:network-caching=1000
+http://cdn.elsalvadordigital.com:1935/wowtv/wowtv/chunklist_w84588335.m3u8
+#EXTINF:0,CANAL 10 CHIAPAS
+#EXTVLCOPT:network-caching=1000
+http://klive-a.akamaihd.net/dc-0/live/hls/p/290412/e/0_es0kdjdz/sd/10000/t/bj1DqoE8O0tNhHgd6BvqXQ/index-s32.m3u8
+#EXTINF:0,ENTRETENIMIENTO 2:MAXIMA TV
+#EXTVLCOPT:network-caching=1000
+http://190.107.176.55:1935/live/maxima-fm/playlist.m3u8
+#EXTINF:0,ENTRETENIMIENTO 2:FASHION TV
+#EXTVLCOPT:network-caching=1000
+http://fash1043.cloudycdn.services/slive/_definst_/ftv_paris_adaptive.smil/chunklist.m3u8
+#EXTINF:0,ECUAVISA HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://elcanaldelfutbol.com/static/wowza/test/hls/20001/720p/playlist.m3u8
+#EXTINF:0,TELEMEDELLIN
+#EXTVLCOPT:network-caching=1000
+http://level3itvo.cdnar.net/itvmedia/14/1/channel_000.m3u8
+#EXTINF:0,BRAZIL:PUC TV Goias
+#EXTVLCOPT:network-caching=1000
+http://flash.softhost.com.br:1935/pucgoias/aovivo/live.m3u8
+#EXTINF:0,BRAZIL:Rede Familia
+#EXTVLCOPT:network-caching=1000
+http://srv9.zoeweb.tv:1935/zw901/smil:zw901.smil/playlist.m3u8
+#EXTINF:0,5TV Corrientes
+#EXTVLCOPT:network-caching=1000
+http://www.coninfo.net:1935/tvcinco/live1/chunklist_w1546509083.m3u8
+#EXTINF:0,AR:Play - 98.1 TV - Marcos Juarez - CO Cordoba
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0128
+#EXTINF:0,ARGENTINA:13 Max
+#EXTVLCOPT:network-caching=1000
+http://coninfo.net:1935/13maxhd/live_720p/chunklist_w352743074.m3u8
+#EXTINF:0,PERU:Radio San Borja 91.1 FM Lima
+#EXTVLCOPT:network-caching=1000
+https://5949aa132c8fb.streamlock.net:554/iptvsanborja/livesanborjatv/playlist.m3u8
+#EXTINF:0,MEXICO:Efekto TV
+#EXTVLCOPT:network-caching=1000
+http://grupomac-lh.akamaihd.net/i/004rss0k8_1@301782/index_1_av-p.m3u8
+#EXTINF:0,ARGENTINA:Canal 9 Comodoro Rivadavia
+#EXTVLCOPT:network-caching=1000
+http://live.canalnueve.tv:8082/hls/canal.m3u8
+#EXTINF:0,ARGENTINA:Canal Local Olavarria
+#EXTVLCOPT:network-caching=1000
+http://186.0.180.11:1935/festival/mp4:festival/playlist.m3u8
+#EXTINF:0,CHILE:TV POP
+#EXTVLCOPT:network-caching=1000
+http://v3.tustreaming.cl/tvpop/live1/index.m3u8
+#EXTINF:0,COSTA RICA:Radio 88 Stereo
+#EXTVLCOPT:network-caching=1000
+http://k3.usastreams.com:1935/CableLatino/88stereo/chunklist_w1223558379.m3u8
+#EXTINF:0,DOMINICAN REP:Naranja TV
+#EXTVLCOPT:network-caching=1000
+http://ciez45.live.cloud.influxis.com/ciez45/_definst_/NaranjaTV/playlist.m3u8
+#EXTINF:0,GUATEMALA:Guatevision Canal 25*
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIGT0009&mode=12
+#EXTINF:0,PANAMA:RPC Radio
+#EXTVLCOPT:network-caching=1000
+http://cdnlive.medcom.com.pa/rpcradio/source/chunks.m3u8
+#EXTINF:0,PANAMA:Telemetro Radio
+#EXTVLCOPT:network-caching=1000
+http://cdnlive.medcom.com.pa/tmradio/source/chunks.m3u8
+#EXTINF:0,HONDURAS:TSi
+#EXTVLCOPT:network-caching=1000
+https://trinity-lh.akamaihd.net/i/TelevicentroLive1_d@17977/master.m3u8
+#EXTINF:0,a Super 3
+#EXTVLCOPT:network-caching=1000
+http://ccma-tva-int-cellnex-live-hls.secure.footprint.net/int/ngrp:c33_web/chunklist_b1296000.m3u8
+#EXTINF:0,HD Fashion
+#EXTVLCOPT:network-caching=1000
+http://95.67.47.115/hls/hdfashion_ua_hi/index.m3u8?xtreamiptv.m3u8
+#EXTINF:0,TV Peru (Alt) | SD
+#EXTVLCOPT:network-caching=1000
+http://cdnh4.iblups.com/hls/irtp.m3u8
+#EXTINF:0,Cadena Sudeste TV
+#EXTVLCOPT:network-caching=1000
+http://stmv3.questreaming.com/cadenasd/cadenasd/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,Canal 2 AVC Santa Teresita
+#EXTVLCOPT:network-caching=1000
+http://www.portaldelmar.tv/live/avc/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,Canal 9 Litoral Parana
+#EXTVLCOPT:network-caching=1000
+https://5975e06a1f292.streamlock.net:4443/c9web/ngrp:c9web_all/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,Radio del Aire 89.5 FM La Plata
+#EXTVLCOPT:network-caching=1000
+http://streamyes.alsolnet.com/radiodelairetv/live/playlist.m3u8?fluxustv.m3u8
+#EXTINF:0,TEN Honduras | HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+http://stream.grupoabchn.com:1935/TENHD/TENLive.smil/master.m3u8
+#EXTINF:0,Guatevision | SD
+#EXTVLCOPT:network-caching=1000
+http://api.new.livestream.com/accounts/25697071/events/7829275/live.m3u8
+#EXTINF:0,La Super TV
+#EXTVLCOPT:network-caching=1000
+http://iptvcolombia.ddns.net/hls-live/livepkgr/_definst_/liveevent/lasupertv.m3u8
+#EXTINF:0,Nicoya TV
+#EXTVLCOPT:network-caching=1000
+http://k4.usastreams.com/nicoyatv/nicoyatv/chunklist_w1409466758.m3u8
+#EXTINF:0,TV Sur | SD
+#EXTVLCOPT:network-caching=1000
+http://205.164.56.130:1935/tvsur81/tvsur81/playlist.m3u8
+#EXTINF:0,Telemicro 5 (Opt-2)
+#EXTVLCOPT:network-caching=1000
+http://stream.grupotelemicro.com/hd.m3u8
+#EXTINF:0,Palenque TV
+#EXTVLCOPT:network-caching=1000
+http://www.channel.tevemi.com:1935/PalenqueTv/PalenqueTv/playlist.m3u8
+#EXTINF:0,Multimedios CDMX
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/5b80728b0a2ea475ba2359a5.m3u8?ref=http://www.multimedios.com
+#EXTINF:0,Multimedios Monterrey
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8?ref=http://www.multimedios.com
+#EXTINF:0,Multimedios Torreon
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8?ref=http://www.multimedios.com
+#EXTINF:0,Multimedios Costa Rica
+#EXTVLCOPT:network-caching=1000
+http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?ref=http://www.multimedios.com
+#EXTINF:0,CBTV
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/cbtv/videocbtv/.m3u8?DVR
+#EXTINF:0,13 MAX (Argentina)
+#EXTVLCOPT:network-caching=1000
+http://coninfo.net:1935/13maxhd/live_720p/.m3u8
+#EXTINF:0,Multivision Argentina
+#EXTVLCOPT:network-caching=1000
+http://panel.dattalive.com:1935/8250/8250/.m3u8
+#EXTINF:0,Tec TV
+#EXTVLCOPT:network-caching=1000
+http://tectv.secure2.footprint.net/hls-live/streamroot_lsd2latam-tectv/_definst_/live.m3u8
+#EXTINF:0,MiamiTV Internacional
+#EXTVLCOPT:network-caching=1000
+http://usaserver.miamitvchannel.com/miamitv/smil:miamitv/.m3u8
+#EXTINF:0,TVN Panama
+#EXTVLCOPT:network-caching=1000
+http://ssai-apac.ooyala.com/hls/delta/CFLIVE/out/u/ezye7lz7hql35/107829/JlbDRrZjE6JBi2W0IpB3pRbFcNpyNh5W/cn/34ee71d50185402b81af1ebb43af1706.m3u8
+#EXTINF:0,TVMax
+#EXTVLCOPT:network-caching=1000
+http://ssai-apac.ooyala.com/hls/delta/CFLIVE/out/u/ezye7lz7hql35/107829/xkbjFrZjE6C0XcIGJRrNEk-TEe8LBvv8/cn/9f9cf618b2464b86b7a7a074ab605613.m3u8
+#EXTINF:0,Next TV
+#EXTVLCOPT:network-caching=1000
+http://198.1.117.5:1935/live/livestream/.m3u8
+#EXTINF:0,Wow TV
+#EXTVLCOPT:network-caching=1000
+http://cdn.elsalvadordigital.com:1935/wowtv/wowtv/playlist.m3u8?
+#EXTINF:0,TMTV
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/tmtv/videotmtv/.m3u8
+#EXTINF:0,Music Top
+#EXTVLCOPT:network-caching=1000
+http://live-edge01.telecentro.net.ar/live/musictop.smil/.m3u8
+#EXTINF:0,SRTV Cultura
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/c7cultura/videoc7cultura/.m3u8?DVR
+#EXTINF:0,SRTV Noticias
+#EXTVLCOPT:network-caching=1000
+http://streamingcws20.com:1935/c7noticias/videoc7noticias/.m3u8?DVR
+#EXTINF:0,ABC News
+#EXTVLCOPT:network-caching=1000
+http://abclive2-lh.akamaihd.net/i/abc_live11@423404/master.m3u8
+#EXTINF:0,TELEVISION DEL ESTE
+#EXTVLCOPT:network-caching=1000
+http://cm.hostlagarto.com:8081/ESTV/estv.myStream/playlist.m3u8
+#EXTINF:0,NBA_TV
+#EXTVLCOPT:network-caching=1000
+http://189.216.247.113/Content/HLS/Live/Channel(NBA_TV)/index.m3u8
+#EXTINF:0,Canal U CORDOBA
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0118
+#EXTINF:0,AR:LU82 Canal 10 - 43.1TV - Mar del Plata TV - BA Buenos Aires
+#EXTVLCOPT:network-caching=1000
+http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0089
+#EXTINF:0,CHILE:Cachipum.tv
+#EXTVLCOPT:network-caching=1000
+http://edge1.cl.grupoz.cl/cachipuntv/live/chunklist_w2057048261.m3u8
+#EXTINF:0,09 AMERICA TV HD www.achoAPPS.com
+#EXTVLCOPT:network-caching=1000
+https://stream01-xrolaglsgc.stackpathdns.com/video/BJQRNMF6b.m3u8
+#EXTINF:0,Kurt Cobain: Montage of Heck
+#EXTVLCOPT:network-caching=1000
+https://cdn.pavideohost.com/contents/s/f8/bf/ef/87176e28b664c08d498c486fda/720p/01316773599972.mp4
+#EXTINF:0,Videomix:Yearmix2015
+#EXTVLCOPT:network-caching=1000
+https://ia600505.us.archive.org/5/items/DJPanduroVideoYearmix2015/DJ%20Panduro%20-%20Video%20Yearmix%202015.mp4

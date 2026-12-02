@@ -1,0 +1,1071 @@
+#EXTM3U
+#EXTINF:0,13C (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
+#EXTINF:0,13 Festival (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
+#EXTINF:0,13 Humor (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
+#EXTINF:0,13 Go (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:0,13 Realities (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
+#EXTINF:0,13Teleseries (720p)
+#EXTVLCOPT:network-caching=1000
+https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
+#EXTINF:0,A&E Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/A&E/index.m3u8
+#EXTINF:0,AMC en Espanol (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:0,AMC Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/AMCHD/index.m3u8
+#EXTINF:0,AMC Series Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:0,America Television (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:0,America TeVe (1080p)
+#EXTVLCOPT:network-caching=1000
+https://live.gideo.video/americateve2/master.m3u8
+#EXTINF:0,Antofagasta TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
+#EXTINF:0,Austral TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8
+#EXTINF:0,Autentica Television (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.obslivestream.com/autenticatvmux/index.m3u8
+#EXTINF:0,AXN (Spain) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703
+#EXTINF:22,AXN Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/AXN/index.m3u8
+#EXTINF:11,AXN Latin America Andes (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.8.199:8000/play/a0cu/index.m3u8
+#EXTINF:0,Barbe TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
+#EXTINF:0,BBC Drama (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,BestClasicosTV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:0,Bob Esponja (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:0,Bob Esponja Pantalones Cuadrados (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+#EXTINF:0,Boomerang (United States) (720p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:0,Buin Somos Todos (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://bst.buin.cl/0.m3u8
+#EXTINF:0,Canal 13 (Chile) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/Canal13HD/index.m3u8
+#EXTINF:0,Canal Congreso (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:0,Canal Infantil (1080p)
+#EXTVLCOPT:network-caching=1000
+http://179.1.196.222:9000/play/a02y/index.m3u8
+#EXTINF:0,Canal PyC (720p)
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
+#EXTINF:0,Cartoon Network Latin America North Atlantic (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.173.12.70:8000/play/a0fj
+#EXTINF:0,Cartoon Network Latin America South Atlantic (1080p)
+#EXTVLCOPT:network-caching=1000
+http://158.172.217.18:8000/play/a03a/index.m3u8
+#EXTINF:0,Cartoon Network Latin America South Pacific (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.167.1.138:8000/play/a00w
+#EXTINF:0,Cartoonito Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.173.12.70:8000/play/a0hh
+#EXTINF:0,Chile Channel (720p)
+#EXTVLCOPT:network-caching=1000
+https://v2.tustreaming.cl/chilechannel/index.m3u8
+#EXTINF:0,ChileVision (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/CHVHD/index.m3u8
+#EXTINF:0,Cine Adrenalina
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:0,Cine Amor
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
+#EXTINF:0,Cine Familiar (1080p)
+#EXTVLCOPT:network-caching=1000
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8
+#EXTINF:0,Cine Friki (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:0,Cine Hispano (1080p)
+#EXTVLCOPT:network-caching=1000
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
+#EXTINF:0,Cine Premiere
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:0,Cine Premium (1080p)
+#EXTVLCOPT:network-caching=1000
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
+#EXTINF:0,Cine Sony (720p)
+#EXTVLCOPT:network-caching=1000
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:0,Cine Terror
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
+#EXTINF:0,Cine Terror LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcddf1ed95e740009fef7ab.m3u8
+#EXTINF:0,Cine Western (Spain) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:0,Cinecanal (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:0,Cinecanal Pacific (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:0,Cinecanal South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:0,CineLatino (720p)
+#EXTVLCOPT:network-caching=1000
+http://168.196.127.137:6001/play/a08o/index.m3u8
+#EXTINF:0,Cinemax (United States) West (720p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:0,Cinemax Hits (1080p)
+#EXTVLCOPT:network-caching=1000
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:0,Cinemax Latin America (720p)
+#EXTVLCOPT:network-caching=1000
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:0,Claro Cinema (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a039/index.m3u8
+#EXTINF:0,Claro Musica TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a010
+#EXTINF:0,Claro Sports (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:0,Claro Television Dominicana (360p)
+#EXTVLCOPT:network-caching=1000
+https://streamunoapp.com:3960/live/claroteledomlive.m3u8
+#EXTINF:0,Claro Vision TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
+#EXTINF:0,CNN en Espanol (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:0,CNN International Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://168.228.44.241:9997/play/a073/index.m3u8
+#EXTINF:0,Comedia a lo bestia de Pluto TV
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+#EXTINF:0,Comedy Central (Spain) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://90.170.214.40:9700/stream/avatel/comedycentral/master.m3u8
+#EXTINF:0,Comedy Central en Espanol
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
+#EXTINF:0,Comedy Central Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+#EXTINF:0,Comedy Central Pluto TV LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
+#EXTINF:0,Comedy Central South Park LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
+#EXTINF:0,Concepcion TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://stream.blserver.cl/hls/ctv/index.m3u8
+#EXTINF:0,Corazon TV (720p)
+#EXTVLCOPT:network-caching=1000
+http://181.79.86.130:8000/play/a05d/index.m3u8
+#EXTINF:0,CSI en espanol
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8
+#EXTINF:0,CSI: Miami LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8
+#EXTINF:0,Cumbia Mix (720p)
+#EXTVLCOPT:network-caching=1000
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+#EXTINF:0,DAZN F1 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8
+#EXTINF:0,De Pelicula Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+#EXTINF:0,De Pelicula Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+http://200.115.120.1:8000/play/ca030/index.m3u8
+#EXTINF:0,De Pelicula US (720p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/DEPELICULA/index.m3u8
+#EXTINF:0,Discovery Channel Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:0,Discovery Channel Latin America South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+#EXTINF:0,Discovery Home & Health Latin America South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:0,Discovery Kids Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:0,Discovery Kids Latin America Chile (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:0,Discovery Kids Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:0,Discovery Science Latin America (720p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:0,Discovery Theater Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:0,Discovery Turbo Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:0,Discovery World (1080p)
+#EXTVLCOPT:network-caching=1000
+http://168.196.127.137:6001/play/a097/index.m3u8
+#EXTINF:0,Disney Channel (United States) (720p)
+#EXTVLCOPT:network-caching=1000
+http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
+#EXTINF:0,Disney Channel Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/DisneyHD/index.m3u8
+#EXTINF:0,Disney Channel Latin America Center (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:0,Disney Channel Latin America Mexico (720p)
+#EXTVLCOPT:network-caching=1000
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+#EXTINF:0,Disney Channel Latin America North (576p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:0,Disney Channel Latin America Panregional HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
+#EXTINF:0,Disney Jr. Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:0,Disney Jr. Latin America North HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.14.26:4000/play/a073/index.m3u8
+#EXTINF:0,Disney Jr. Latin America South (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.185.163.75:8000/play/a016/index.m3u8
+#EXTINF:0,Disney Jr. Latin America South HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
+#EXTINF:0,Disney Junior (United States) (480p)
+#EXTVLCOPT:network-caching=1000
+http://tvsen5.aynascope.net/disney/index.m3u8
+#EXTINF:0,Disney XD (United States) (720p)
+#EXTVLCOPT:network-caching=1000
+http://89.187.179.148:826/1368/gXwiagaXda/1672
+#EXTINF:0,Doraemon (720p)
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation" - DreamWorks Channel Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8
+#EXTINF:0,DSports 2
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
+#EXTINF:0,DSports (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.187.7.252:8000/play/a03d/index.m3u8
+#EXTINF:0,E! Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
+#EXTINF:0,E! Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.134.250.110:8000/play/a00x/index.m3u8
+#EXTINF:0,E! Latin America Mexico (720p)
+#EXTVLCOPT:network-caching=1000
+http://72.1.184.5:8089/play/a05d/index.m3u8
+#EXTINF:0,El Chavo TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:0,ESPN 2 Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports" - ESPN 3 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Sports" - ESPN 3 Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:network-caching=1000
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports" - ESPN 4 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+#EXTINF:0,ESPN 5 Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports" - ESPN 6 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+#EXTINF:0,ESPN 7 Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
+#EXTINF:0,ESPN Deportes HD (720p)
+#EXTVLCOPT:network-caching=1000
+http://168.228.44.241:9998/play/a0dz/index.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports" - ESPN Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Sports" - ESPN Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:network-caching=1000
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
+#EXTINF:0,ESPN Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:0, like Gecko) Chrome/145.0.0.0 Safari/537.36" group-title="Sports" - ESPN Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
+#EXTINF:0,ESPN Premium
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+#EXTINF:0,ESPN Premium HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://158.172.155.130:8000/play/a0ao/index.m3u8
+#EXTINF:0,eSports Max TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+#EXTINF:0,Eurosport 1 Spain (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
+#EXTINF:0,Eurosport 2 Spain (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
+#EXTINF:0,F10 HD (720p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/F10HD/index.m3u8
+#EXTINF:0,FIFA+ Hispanic America (720p)
+#EXTVLCOPT:network-caching=1000
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:0,FIFA+ Spain (720p)
+#EXTVLCOPT:network-caching=1000
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:0,Film & Arts (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/FilmArtsHD/index.m3u8
+#EXTINF:0,Filmex (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
+#EXTINF:0,Filmex Clasico (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:0,FOX
+#EXTVLCOPT:network-caching=1000
+https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
+#EXTINF:0,FOX Central (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:0,Fox Deportes (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
+#EXTINF:0,Fox Sports (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.59.227.20:8000/play/a085/index.m3u8
+#EXTINF:0,Fox Sports HD
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:0,FX Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment" - FX Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
+#EXTINF:0,Golden (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
+#EXTINF:0,Golden Edge (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
+#EXTINF:0,Golden Plus (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.5.118.152:8000/play/a03p/index.m3u8
+#EXTINF:0,Golden Premier 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:0,Golden Premier (1080p)
+#EXTVLCOPT:network-caching=1000
+http://200.57.28.141:8540/play/a0ln
+#EXTINF:0,HBO 2 Latin America HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:0,HBO (United States) (720p)
+#EXTVLCOPT:network-caching=1000
+http://tvsen7.aynascope.net/hbo/index.m3u8
+#EXTINF:0,HBO Family Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:0,HBO Hits (720p)
+#EXTVLCOPT:network-caching=1000
+http://tvsen7.aynascope.net/hbo2/index.m3u8
+#EXTINF:0, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Undefined" - HBO Latin America SD (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:network-caching=1000
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Movies" - HBO Mundi Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:network-caching=1000
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
+#EXTINF:0,HBO Pop Latin America (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:0,HBO Xtreme Latin America
+#EXTVLCOPT:network-caching=1000
+http://181.78.61.202:8000/play/a02a
+#EXTINF:0,HBO+ Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
+#EXTINF:0,Hey Arnold!
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
+#EXTINF:0,History 2 Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
+#EXTINF:0,History Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/HistoryHD/index.m3u8
+#EXTINF:0,History Latin America South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+#EXTINF:0,Iquique TV (1080p)
+#EXTVLCOPT:network-caching=1000
+https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
+#EXTINF:0,La Rosa de Guadalupe (360p)
+#EXTVLCOPT:network-caching=1000
+https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8
+#EXTINF:0,Las Estrellas Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
+#EXTINF:0,Las Tortugas Ninja (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
+#EXTINF:0,MacGyver LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
+#EXTINF:0,MAX Anime (1080p)
+#EXTVLCOPT:network-caching=1000
+https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
+#EXTINF:0,Maxcine 2 (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
+#EXTINF:0,Maxcine (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
+#EXTINF:0,Maxcine Comedy (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:0,Maxcine Family (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
+#EXTINF:0,Maxcine Kids (720p)
+#EXTVLCOPT:network-caching=1000
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+#EXTINF:0,Mega 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:0,Mega (Chile) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTINF:0,Mega Ficcion (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:0,Meganoticias Ahora (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+#EXTINF:0,Monumental TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.128.214.97:64333/play/a046/index.m3u8
+#EXTINF:0,Movistar Deportes (1080p)
+#EXTVLCOPT:network-caching=1000
+http://195.178.110.110/movistar/index.m3u8
+#EXTINF:0,Movistar Plus (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.4.1.201:8000/play/a19y/index.m3u8
+#EXTINF:0,Mr Bean Animated ES (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:0,MTV Biggest Pop LatAm (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
+#EXTINF:0,MTV Classic LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
+#EXTINF:0,MTV en Espanol
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
+#EXTINF:0,MTV Flow Latino LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
+#EXTINF:0,MTV Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/MTVHD/index.m3u8
+#EXTINF:0,MTV Originals
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
+#EXTINF:0,MTV Pluto TV LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
+#EXTINF:0,MTV Reality LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8
+#EXTINF:0,MTV Ridiculousness LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8
+#EXTINF:0,MTV Rocks LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
+#EXTINF:0,MTV Teen Mom (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-620fd9f4afb9a80007a9c6d5.m3u8
+#EXTINF:0,National Geographic (Mexico) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:0,National Geographic Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:0,Nick Jr. Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:0,Nickelodeon (Spain)
+#EXTVLCOPT:network-caching=1000
+http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8
+#EXTINF:0,Nickelodeon (Spain) HD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8
+#EXTINF:0,Nickelodeon Clasico (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
+#EXTINF:0,Nickelodeon Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:0,Nickelodeon Teen LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
+#EXTINF:0,Nickelodeon Toons LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
+#EXTINF:0,Oli TV (Chile) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://v4.tustreaming.cl/retroplaytv/index.m3u8
+#EXTINF:0,One Piece LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8
+#EXTINF:0,One Piece Spain
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
+#EXTINF:0,Plim Plim (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.70.168.162:1503/play/a02a/index.m3u8
+#EXTINF:0,Pluto TV Amor y Mentiras
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-698a45156dc3c71eb1ba6599.m3u8
+#EXTINF:0,Pluto TV Animales
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
+#EXTINF:0,Pluto TV Anime LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8
+#EXTINF:0,Pluto TV Aventura
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8
+#EXTINF:0,Pluto TV Catastrofes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+#EXTINF:0,Pluto TV Cine Accion
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
+#EXTINF:0,Pluto TV Cine Clasico
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
+#EXTINF:0,Pluto TV Cine Comedia (Germany)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
+#EXTINF:0,Pluto TV Cine Comedia (United States)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f513564e4622a0007c578c0.m3u8
+#EXTINF:0,Pluto TV Cine Comedia (United States) LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8
+#EXTINF:0,Pluto TV Cine Crimen
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
+#EXTINF:0,Pluto TV Cine de autor
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
+#EXTINF:0,Pluto TV Cine Drama LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
+#EXTINF:0,Pluto TV Cine Estelar
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
+#EXTINF:0,Pluto TV Cine Familia LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
+#EXTINF:0,Pluto TV Cine Inspirador
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8
+#EXTINF:0,Pluto TV Cine Romance LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8
+#EXTINF:0,Pluto TV Cine Romantico
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+#EXTINF:0,Pluto TV Cine Suspenso
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8
+#EXTINF:0,Pluto TV Cocina
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+#EXTINF:0,Pluto TV Comedia made in Spain
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+#EXTINF:0,Pluto TV Comedias Romanticas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
+#EXTINF:0,Pluto TV Competencias
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd6d935d000120009bc1132.m3u8
+#EXTINF:0,Pluto TV Deportes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:0,Pluto TV Diseno
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
+#EXTINF:0,Pluto TV Documentales
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ddc503ac7ef120009b101a2.m3u8
+#EXTINF:0,Pluto TV Dog el cazarrecompensas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8
+#EXTINF:0,Pluto TV Dramas Coreanos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6185a9a88b2ce30007de5128.m3u8
+#EXTINF:0,Pluto TV Dramas Coreanos Teen
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6661d5424b10960008599fa3.m3u8
+#EXTINF:0,Pluto TV E-Sports
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:0,Pluto TV El Reino Infantil
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6523f672a6c38300088cb807.m3u8
+#EXTINF:0,Pluto TV Estilo de Vida
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde0657444a40009cd2422.m3u8
+#EXTINF:0,Pluto TV Estrellas de Accion
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
+#EXTINF:0,Pluto TV Gasolina
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8
+#EXTINF:0,Pluto TV Gore & Slasher
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
+#EXTINF:0,Pluto TV Historia (Germany) (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
+#EXTINF:0,Pluto TV Historia (United States) LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8
+#EXTINF:0,Pluto TV Historias de Ultratumba
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f4d3696d938c900072679fd.m3u8
+#EXTINF:0,Pluto TV Humor
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8
+#EXTINF:0,Pluto TV Impacto
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8
+#EXTINF:0,Pluto TV Invasion Alien
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
+#EXTINF:0,Pluto TV Junior LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
+#EXTINF:0,Pluto TV K-Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
+#EXTINF:0,Pluto TV Karaoke por Stingray LatAm (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8
+#EXTINF:0,Pluto TV Kids LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
+#EXTINF:0,Pluto TV Kids Classics (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:0,Pluto TV Los nuevos detectives
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
+#EXTINF:0,Pluto TV Melrose Place
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+#EXTINF:0,Pluto TV Mi Obsesion Favorita
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6109ab25b84d6a0007504886.m3u8
+#EXTINF:0,Pluto TV Minuto Para Ganar
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
+#EXTINF:0,Pluto TV Misterios LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde2f53449c50009b2b4dc.m3u8
+#EXTINF:0,Pluto TV Misterios Medicos
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
+#EXTINF:0,Pluto TV Motor (Germany)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+#EXTINF:0,Pluto TV Naturaleza
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd85eac039bba0009e86d1d.m3u8
+#EXTINF:0,Pluto TV Novelas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5cf96c0222df39f1a338d163.m3u8
+#EXTINF:0,Pluto TV Novelas LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde0cc2efd2700090b7ff4.m3u8
+#EXTINF:0,Pluto TV Novelas de Mexico
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8
+#EXTINF:0,Pluto TV Novelas de Otros Continentes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-686eed4c677f2f98b4a1ccd4.m3u8
+#EXTINF:0,Pluto TV Novelas de Venezuela
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6474a86917f5e100089a0c1c.m3u8
+#EXTINF:0,Pluto TV Nuestro Cine
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5defde6d6c07b50009cf0757.m3u8
+#EXTINF:0,Pluto TV Peleas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e98b0447665f200078caded.m3u8
+#EXTINF:0,Pluto TV Psycho
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
+#EXTINF:0,Pluto TV Reality LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde197f6591d0009839e04.m3u8
+#EXTINF:0,Pluto TV Sci-Fi
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8
+#EXTINF:0,Pluto TV Sci-Fi LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8
+#EXTINF:0,Pluto TV Series
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8
+#EXTINF:0,Pluto TV Series criminales
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
+#EXTINF:0,Pluto TV Series de Accion
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8
+#EXTINF:0,Pluto TV Series de Comedia
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8
+#EXTINF:0,Pluto TV Series de Crimen
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8
+#EXTINF:0,Pluto TV Series de Drama
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-655f636d954b020008c93299.m3u8
+#EXTINF:0,Pluto TV Series de Otros Continentes
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6806d570c178637410ae4962.m3u8
+#EXTINF:0,Pluto TV Series de Sci-Fi
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8
+#EXTINF:0,Pluto TV Series Latinas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
+#EXTINF:0,Pluto TV Series Retro
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8
+#EXTINF:0,Pluto TV Teen (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:0,Pluto TV Telenovelas Clasicas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+#EXTINF:0,Pluto TV Velocidad
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5dd6dc7480e3550009133d4a.m3u8
+#EXTINF:0,Pluto TV Vida Real LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5df265697ec3510009df1ef0.m3u8
+#EXTINF:0,Pluto TV Western ES
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:0,Pluto TV Zombies
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
+#EXTINF:0,Rakuten TV Action Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8
+#EXTINF:0,Rakuten TV Comedy Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8
+#EXTINF:0,Rakuten TV Drama Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8
+#EXTINF:0,Rakuten TV Family Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
+#EXTINF:0,Rakuten TV Top Movies (1080p)
+#EXTVLCOPT:network-caching=1000
+https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+#EXTINF:0,Raly TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://cloudvideo.servers10.com:8081/8072/index.m3u8
+#EXTINF:0,Ranchenato TV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.12.119:16123/play/ch15/index.m3u8
+#EXTINF:0,Red Bull TV ES (1080p)
+#EXTVLCOPT:network-caching=1000
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:0,Rock & Pop (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.128.214.97:64333/play/a032/index.m3u8
+#EXTINF:0,SensaCine TV x Pluto
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
+#EXTINF:0,Shin-chan (720p)
+#EXTVLCOPT:network-caching=1000
+https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
+#EXTINF:0,Sin tetas no hay paraiso
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
+#EXTINF:0,Sky Sports 1 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:0,Sky Sports 2 (1080p)
+#EXTVLCOPT:network-caching=1000
+http://200.115.120.1:8000/play/ca82266/index.m3u8
+#EXTINF:0,Somos TV (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
+#EXTINF:0,Sony Canal Novelas
+#EXTVLCOPT:network-caching=1000
+https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
+#EXTINF:0,Sony Channel (Argentina) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:0,Sony Channel Andes (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/SonyHD/index.m3u8
+#EXTINF:0,Sony Movies Latin America (720p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+#EXTINF:0,South Park Version Original
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
+#EXTINF:0,South Park: Coleccion Cartman
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65df731cec9fda0008b7aa8d.m3u8
+#EXTINF:0,South Park: Coleccion Kenny
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65df7272ec9fda0008b7a970.m3u8
+#EXTINF:0,South Park: Coleccion Kyle
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65df73520d4561000817c29b.m3u8
+#EXTINF:0,South Park: Coleccion Stan
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-65df72db18036500081a8292.m3u8
+#EXTINF:0,Space (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:0,Star Channel (Chile) (720p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+#EXTINF:0,Star Channel (Colombia) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.61.47.54:8000/play/a035/index.m3u8
+#EXTINF:0,Star Channel Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+#EXTINF:0,Star Channel Latin America South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+#EXTINF:0,Star Trek LatAm
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8
+#EXTINF:0,Studio Universal Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
+#EXTINF:0,Studio Universal Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:2000/play/a04o/index.m3u8
+#EXTINF:0,Studio Universal Latin America South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
+#EXTINF:0,T13 En Vivo (1080p)
+#EXTVLCOPT:network-caching=1000
+https://redirector.dps.live/hls/t13/playlist.m3u8
+#EXTINF:0,TCM Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.14.26:4000/play/a04d/index.m3u8
+#EXTINF:0,TCM Latin America Chile (1080p)
+#EXTVLCOPT:network-caching=1000
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:0,TCM Latin America South (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:0,Telecanal (720p)
+#EXTVLCOPT:network-caching=1000
+http://45.232.210.1:8029/play/a00s/index.m3u8
+#EXTINF:0,Telemundo Internacional (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.173.231.22:8000/play/a01h/index.m3u8
+#EXTINF:0,Telemundo Internacional Central America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+#EXTINF:0,The Walking Dead en Espanol (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
+#EXTINF:0,TNT (United States) (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+http://212.5.144.156/tnt/index.m3u8
+#EXTINF:0,TNT (United States) West (720p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+#EXTINF:0,TNT Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:0,TNT Latin America Argentina (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.134.141.161:2200/ARG/TNT/index.m3u8
+#EXTINF:0,TNT Latin America Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:0, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Undefined" - TNT Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:network-caching=1000
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
+#EXTINF:0,TNT Sports (Argentina)
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:0,TNT Sports (Argentina) SD (576p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.79.131:8000/play/a0mo
+#EXTINF:0,TNT Sports (Chile) (480p)
+#EXTVLCOPT:network-caching=1000
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+#EXTINF:0,TNT Sports Premium ArgentinaHD (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:0,TNT Sports Premium HD
+#EXTVLCOPT:network-caching=1000
+https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+#EXTINF:0,Tooncast (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:0,TV Rivera [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://movil.ejeserver.com/live/tvrivera.m3u8
+#EXTINF:0,TV Senado (Chile) (360p)
+#EXTVLCOPT:network-caching=1000
+https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
+#EXTINF:0,TV+ (1080p)
+#EXTVLCOPT:network-caching=1000
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
+#EXTINF:0,TV+ Chincha (720p)
+#EXTVLCOPT:network-caching=1000
+https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
+#EXTINF:0,TVN (Chile) (1080p)
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/TVNHD/index.m3u8
+#EXTINF:0,TyC Sports (1080p)
+#EXTVLCOPT:network-caching=1000
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:0,UCV TV (720p)
+#EXTVLCOPT:network-caching=1000
+https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8
+#EXTINF:0,Univision Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:0,Univision Tlnovelas (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.6.4.35/TELENOVELAS/index.m3u8
+#EXTINF:0,Via X (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.170.130.224:8000/play/a025/index.m3u8
+#EXTINF:0,VitoTVO (1080p)
+#EXTVLCOPT:network-caching=1000
+http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8
+#EXTINF:0,Warner Channel (720p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:0,Warner Channel Colombia (1080p)
+#EXTVLCOPT:network-caching=1000
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:0,Warner Channel Mexico (1080p) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
+#EXTINF:0,Warner Channel South
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:0,XperTV (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.163.139.42:8000/play/a02x/index.m3u8
+#EXTINF:0,Xtrema Accion
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1434
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:0,Xtrema Cartoons
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:0,Xtrema Cine Clasico
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1460
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
+#EXTINF:0,Xtrema Terror
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
+#EXTVLCOPT:network-caching=1000
+https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+#EXTINF:0,Zona Latina (576p)
+#EXTVLCOPT:network-caching=1000
+http://45.170.130.224:8000/play/a00x/index.m3u8
+
